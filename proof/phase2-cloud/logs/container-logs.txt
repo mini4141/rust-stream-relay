@@ -1,0 +1,13 @@
+# relay app container logs (Log Analytics via az containerapp logs), last lines
+2026-12-08T15:04:59.66106  Connecting to the container 'relay-a'...
+2026-12-08T15:04:59.76886  Successfully Connected to container: 'relay-a' [Revision: 'ca-relay--alrfyju', Replica: 'ca-relay--alrfyju-6f97d8dbb7-4jhxp']
+2026-12-08T15:03:49.7112085Z stdout F {"timestamp":"2026-12-08T15:03:49.707299Z","level":"INFO","fields":{"message":"starting","node":"relay-a","grpc":"0.0.0.0:50051","http":"0.0.0.0:8080","quic_listen":"None","peer_quic":"Some(\"127.0.0.1:4433\")","kafka":true,"rabbitmq":false},"target":"relay"}
+2026-12-08T15:03:49.7208137Z stdout F {"timestamp":"2026-12-08T15:03:49.720673Z","level":"INFO","fields":{"message":"kafka sink ready","brokers":"ehns-rsr-v6pgn.servicebus.windows.net:9093","topic":"relay.events"},"target":"relay::sinks"}
+2026-12-08T15:03:49.7718942Z stdout F {"timestamp":"2026-12-08T15:03:49.771750Z","level":"INFO","fields":{"message":"http listening","addr":"0.0.0.0:8080"},"target":"relay"}
+2026-12-08T15:03:49.7952607Z stdout F {"timestamp":"2026-12-08T15:03:49.771833Z","level":"INFO","fields":{"message":"grpc listening","addr":"0.0.0.0:50051"},"target":"relay"}
+2026-12-08T15:04:18.4946190Z stdout F {"timestamp":"2026-12-08T15:04:18.494395Z","level":"INFO","fields":{"message":"demo send finished","run":"run-b92ba01a","sent":1000,"acked":1020,"duplicate_acks":20,"failed":0,"elapsed_ms":1354},"target":"relay::http"}
+2026-12-08T15:04:38.5487538Z stdout F {"timestamp":"2026-12-08T15:04:38.548583Z","level":"INFO","fields":{"message":"demo send finished","run":"run-c2d95c06","sent":1000,"acked":1020,"duplicate_acks":20,"failed":0,"elapsed_ms":1216},"target":"relay::http"}
+2026-12-08T15:03:49.5793836Z stdout F {"timestamp":"2026-12-08T15:03:49.576728Z","level":"INFO","fields":{"message":"starting","node":"relay-b","grpc":"127.0.0.1:50052","http":"127.0.0.1:8081","quic_listen":"Some(\"127.0.0.1:4433\")","peer_quic":"None","kafka":false,"rabbitmq":true},"target":"relay"}
+2026-12-08T15:03:53.6692793Z stdout F {"timestamp":"2026-12-08T15:03:53.669094Z","level":"INFO","fields":{"message":"rabbitmq sink ready","queue":"relay.events"},"target":"relay::sinks"}
+2026-12-08T15:03:53.7185693Z stdout F {"timestamp":"2026-12-08T15:03:53.718421Z","level":"INFO","fields":{"message":"quic listening","addr":"Some(127.0.0.1:4433)"},"target":"relay::quic"}
+2026-12-08T15:04:17.3114478Z stdout F {"timestamp":"2026-12-08T15:04:17.311217Z","level":"INFO","fields":{"message":"quic peer connected","remote":"127.0.0.1:41689"},"target":"relay::quic"}

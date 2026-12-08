@@ -1,0 +1,45 @@
+# Deployed Azure resources (az resource list, group rg-rust-stream-relay, region southeastasia)
+Name                   Project            Ephemeral
+---------------------  -----------------  -----------
+acrrsrv6pgn            rust-stream-relay  true
+ehns-rsr-v6pgn         rust-stream-relay  true
+log-rust-stream-relay  rust-stream-relay  true
+cae-rust-stream-relay  rust-stream-relay  true
+ca-rabbitmq            rust-stream-relay  true
+ca-consumer            rust-stream-relay  true
+ca-relay               rust-stream-relay  true
+
+# Event Hub (Kafka API) entities
+Name          Partitions
+------------  ------------
+relay.events  2
+
+# Container Apps
+[
+  {
+    "containers": [
+      "consumer"
+    ],
+    "name": "ca-consumer",
+    "replicas": 1
+  },
+  {
+    "containers": [
+      "rabbitmq"
+    ],
+    "name": "ca-rabbitmq",
+    "replicas": 1
+  },
+  {
+    "containers": [
+      "relay-b",
+      "relay-a"
+    ],
+    "name": "ca-relay",
+    "replicas": 1
+  }
+]
+
+# Cloud window
+start 2026-12-08T14:57:48Z
+captured 2026-12-08T15:04:52Z

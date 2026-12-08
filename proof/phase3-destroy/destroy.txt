@@ -1,0 +1,1306 @@
+destroy start 2026-12-08T15:05:42Z
+[0m[1mrandom_password.rabbit: Refreshing state... [id=none][0m
+[0m[1mrandom_string.suffix: Refreshing state... [id=v6pgn][0m
+[0m[1mazurerm_resource_group.rg: Refreshing state... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay][0m
+[0m[1mazurerm_log_analytics_workspace.law: Refreshing state... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.OperationalInsights/workspaces/log-rust-stream-relay][0m
+[0m[1mazurerm_container_registry.acr: Refreshing state... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.ContainerRegistry/registries/acrrsrv6pgn][0m
+[0m[1mazurerm_eventhub_namespace.eh: Refreshing state... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.EventHub/namespaces/ehns-rsr-v6pgn][0m
+[0m[1mazurerm_container_app_environment.env: Refreshing state... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/managedEnvironments/cae-rust-stream-relay][0m
+[0m[1mazurerm_container_app.rabbitmq: Refreshing state... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/containerApps/ca-rabbitmq][0m
+[0m[1mazurerm_eventhub_namespace_authorization_rule.relay: Refreshing state... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.EventHub/namespaces/ehns-rsr-v6pgn/authorizationRules/relay][0m
+[0m[1mazurerm_eventhub.events: Refreshing state... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.EventHub/namespaces/ehns-rsr-v6pgn/eventhubs/relay.events][0m
+[0m[1mazurerm_container_app.consumer: Refreshing state... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/containerApps/ca-consumer][0m
+[0m[1mazurerm_container_app.relay: Refreshing state... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/containerApps/ca-relay][0m
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  [31m-[0m destroy[0m
+
+Terraform will perform the following actions:
+
+[1m  # azurerm_container_app.consumer[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "azurerm_container_app" "consumer" {
+      [31m-[0m[0m container_app_environment_id  = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/managedEnvironments/cae-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m custom_domain_verification_id = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m id                            = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/containerApps/ca-consumer" [90m-> null[0m[0m
+      [31m-[0m[0m latest_revision_fqdn          = "ca-consumer--fbs8uif.nicewater-0175d82b.southeastasia.azurecontainerapps.io" [90m-> null[0m[0m
+      [31m-[0m[0m latest_revision_name          = "ca-consumer--fbs8uif" [90m-> null[0m[0m
+      [31m-[0m[0m location                      = "southeastasia" [90m-> null[0m[0m
+      [31m-[0m[0m max_inactive_revisions        = 0 [90m-> null[0m[0m
+      [31m-[0m[0m name                          = "ca-consumer" [90m-> null[0m[0m
+      [31m-[0m[0m outbound_ip_addresses         = [
+          [31m-[0m[0m "20.205.150.1",
+          [31m-[0m[0m "20.205.150.0",
+          [31m-[0m[0m "20.205.150.18",
+          [31m-[0m[0m "20.205.149.225",
+          [31m-[0m[0m "20.247.245.155",
+          [31m-[0m[0m "20.247.245.157",
+          [31m-[0m[0m "20.247.245.153",
+          [31m-[0m[0m "20.247.245.143",
+          [31m-[0m[0m "20.247.246.7",
+          [31m-[0m[0m "20.247.246.1",
+          [31m-[0m[0m "4.144.198.126",
+          [31m-[0m[0m "135.171.164.162",
+          [31m-[0m[0m "57.155.85.16",
+          [31m-[0m[0m "4.145.26.116",
+          [31m-[0m[0m "135.171.218.166",
+          [31m-[0m[0m "4.144.176.1",
+          [31m-[0m[0m "57.158.172.75",
+          [31m-[0m[0m "52.230.52.158",
+          [31m-[0m[0m "57.155.21.1",
+          [31m-[0m[0m "52.230.52.238",
+          [31m-[0m[0m "20.195.106.24",
+          [31m-[0m[0m "57.158.172.49",
+          [31m-[0m[0m "20.247.241.107",
+          [31m-[0m[0m "4.144.196.173",
+          [31m-[0m[0m "57.155.222.3",
+          [31m-[0m[0m "20.6.2.239",
+          [31m-[0m[0m "57.155.85.23",
+          [31m-[0m[0m "20.198.186.233",
+          [31m-[0m[0m "135.171.177.155",
+          [31m-[0m[0m "104.43.99.132",
+          [31m-[0m[0m "40.65.175.184",
+          [31m-[0m[0m "23.98.127.141",
+          [31m-[0m[0m "135.171.44.136",
+          [31m-[0m[0m "4.144.199.147",
+          [31m-[0m[0m "20.24.160.6",
+          [31m-[0m[0m "57.155.21.29",
+          [31m-[0m[0m "135.171.21.87",
+          [31m-[0m[0m "52.230.53.44",
+          [31m-[0m[0m "57.155.85.45",
+          [31m-[0m[0m "135.171.194.33",
+          [31m-[0m[0m "104.43.99.167",
+          [31m-[0m[0m "57.155.222.5",
+          [31m-[0m[0m "135.171.201.97",
+          [31m-[0m[0m "4.144.160.249",
+          [31m-[0m[0m "20.44.240.14",
+          [31m-[0m[0m "20.247.169.50",
+          [31m-[0m[0m "52.253.86.165",
+          [31m-[0m[0m "4.145.28.175",
+          [31m-[0m[0m "135.171.164.170",
+          [31m-[0m[0m "104.43.99.135",
+          [31m-[0m[0m "135.171.194.11",
+          [31m-[0m[0m "20.247.188.205",
+          [31m-[0m[0m "20.198.207.101",
+          [31m-[0m[0m "135.171.194.41",
+          [31m-[0m[0m "20.198.207.47",
+          [31m-[0m[0m "135.171.218.160",
+          [31m-[0m[0m "20.24.165.225",
+          [31m-[0m[0m "57.155.222.11",
+          [31m-[0m[0m "20.247.196.116",
+          [31m-[0m[0m "57.155.85.50",
+          [31m-[0m[0m "23.98.125.21",
+          [31m-[0m[0m "135.171.44.186",
+          [31m-[0m[0m "135.171.45.8",
+          [31m-[0m[0m "57.155.222.17",
+          [31m-[0m[0m "52.230.53.33",
+          [31m-[0m[0m "4.144.199.149",
+          [31m-[0m[0m "20.247.160.101",
+          [31m-[0m[0m "52.139.255.6",
+          [31m-[0m[0m "4.144.199.146",
+          [31m-[0m[0m "52.253.87.12",
+          [31m-[0m[0m "135.171.201.191",
+          [31m-[0m[0m "20.44.249.181",
+          [31m-[0m[0m "20.247.196.108",
+          [31m-[0m[0m "20.24.166.188",
+          [31m-[0m[0m "135.171.201.6",
+          [31m-[0m[0m "40.119.236.13",
+          [31m-[0m[0m "135.171.201.31",
+          [31m-[0m[0m "52.253.87.108",
+          [31m-[0m[0m "57.158.172.76",
+          [31m-[0m[0m "4.144.199.170",
+          [31m-[0m[0m "20.6.114.5",
+          [31m-[0m[0m "4.144.194.224",
+          [31m-[0m[0m "135.171.20.58",
+          [31m-[0m[0m "57.158.128.114",
+          [31m-[0m[0m "20.198.192.118",
+          [31m-[0m[0m "20.6.65.200",
+          [31m-[0m[0m "172.188.250.166",
+          [31m-[0m[0m "4.145.180.29",
+          [31m-[0m[0m "20.205.243.128",
+          [31m-[0m[0m "135.171.228.121",
+          [31m-[0m[0m "20.6.122.234",
+          [31m-[0m[0m "57.155.21.38",
+          [31m-[0m[0m "20.247.161.23",
+          [31m-[0m[0m "4.144.152.12",
+          [31m-[0m[0m "4.144.152.13",
+          [31m-[0m[0m "4.144.236.7",
+          [31m-[0m[0m "20.44.249.198",
+          [31m-[0m[0m "20.6.122.164",
+          [31m-[0m[0m "52.230.53.48",
+          [31m-[0m[0m "4.144.158.251",
+          [31m-[0m[0m "20.198.128.121",
+          [31m-[0m[0m "20.198.128.186",
+          [31m-[0m[0m "20.198.128.64",
+          [31m-[0m[0m "20.198.128.69",
+          [31m-[0m[0m "20.247.207.65",
+          [31m-[0m[0m "20.247.207.75",
+          [31m-[0m[0m "20.247.207.73",
+          [31m-[0m[0m "20.247.207.76",
+          [31m-[0m[0m "20.247.207.60",
+          [31m-[0m[0m "20.247.207.71",
+          [31m-[0m[0m "135.171.22.167",
+          [31m-[0m[0m "20.6.2.247",
+          [31m-[0m[0m "20.6.122.238",
+          [31m-[0m[0m "52.230.53.122",
+          [31m-[0m[0m "20.247.221.232",
+          [31m-[0m[0m "135.171.164.200",
+          [31m-[0m[0m "20.247.196.159",
+          [31m-[0m[0m "4.145.127.221",
+          [31m-[0m[0m "20.6.2.243",
+          [31m-[0m[0m "20.247.241.144",
+          [31m-[0m[0m "57.155.48.15",
+          [31m-[0m[0m "20.247.228.81",
+          [31m-[0m[0m "20.247.221.237",
+          [31m-[0m[0m "20.247.206.74",
+          [31m-[0m[0m "4.144.161.92",
+          [31m-[0m[0m "135.171.202.5",
+          [31m-[0m[0m "20.247.196.166",
+          [31m-[0m[0m "57.155.222.25",
+          [31m-[0m[0m "40.119.233.161",
+          [31m-[0m[0m "4.145.127.234",
+          [31m-[0m[0m "20.44.249.201",
+          [31m-[0m[0m "20.247.228.3",
+          [31m-[0m[0m "57.155.72.59",
+          [31m-[0m[0m "135.171.218.168",
+          [31m-[0m[0m "20.247.196.163",
+          [31m-[0m[0m "104.43.99.205",
+          [31m-[0m[0m "4.144.161.104",
+          [31m-[0m[0m "20.198.190.119",
+          [31m-[0m[0m "20.247.226.251",
+          [31m-[0m[0m "104.43.99.203",
+          [31m-[0m[0m "4.144.249.64",
+          [31m-[0m[0m "4.145.29.76",
+          [31m-[0m[0m "20.247.169.163",
+          [31m-[0m[0m "4.144.161.44",
+          [31m-[0m[0m "20.247.211.226",
+          [31m-[0m[0m "20.195.16.122",
+          [31m-[0m[0m "4.144.161.63",
+          [31m-[0m[0m "20.247.241.149",
+          [31m-[0m[0m "57.155.222.23",
+          [31m-[0m[0m "52.139.255.59",
+          [31m-[0m[0m "135.171.22.175",
+          [31m-[0m[0m "20.44.200.61",
+          [31m-[0m[0m "20.44.200.60",
+          [31m-[0m[0m "135.171.194.89",
+          [31m-[0m[0m "20.247.169.135",
+          [31m-[0m[0m "52.230.54.120",
+          [31m-[0m[0m "4.144.236.15",
+          [31m-[0m[0m "135.171.201.251",
+          [31m-[0m[0m "4.144.161.12",
+          [31m-[0m[0m "52.253.87.167",
+          [31m-[0m[0m "20.247.241.162",
+          [31m-[0m[0m "172.188.192.220",
+          [31m-[0m[0m "4.144.199.177",
+          [31m-[0m[0m "135.171.201.223",
+          [31m-[0m[0m "20.247.221.234",
+          [31m-[0m[0m "20.247.189.25",
+          [31m-[0m[0m "135.171.194.65",
+          [31m-[0m[0m "20.247.225.132",
+          [31m-[0m[0m "57.155.62.95",
+          [31m-[0m[0m "20.44.242.27",
+          [31m-[0m[0m "4.145.28.125",
+          [31m-[0m[0m "135.171.22.172",
+          [31m-[0m[0m "4.145.127.174",
+          [31m-[0m[0m "57.155.21.74",
+          [31m-[0m[0m "4.144.225.52",
+          [31m-[0m[0m "20.6.122.236",
+          [31m-[0m[0m "52.148.116.187",
+          [31m-[0m[0m "135.171.201.214",
+          [31m-[0m[0m "20.6.2.255",
+          [31m-[0m[0m "20.212.129.248",
+          [31m-[0m[0m "20.195.33.1",
+        ] [90m-> null[0m[0m
+      [31m-[0m[0m resource_group_name           = "rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m revision_mode                 = "Single" [90m-> null[0m[0m
+      [31m-[0m[0m tags                          = {
+          [31m-[0m[0m "Ephemeral" = "true"
+          [31m-[0m[0m "ManagedBy" = "terraform"
+          [31m-[0m[0m "Owner"     = "alvieirvansyah"
+          [31m-[0m[0m "Project"   = "rust-stream-relay"
+        } [90m-> null[0m[0m
+      [31m-[0m[0m workload_profile_name         = "Consumption" [90m-> null[0m[0m
+
+      [31m-[0m[0m ingress {
+          [31m-[0m[0m allow_insecure_connections = true [90m-> null[0m[0m
+          [31m-[0m[0m custom_domain              = [] [90m-> null[0m[0m
+          [31m-[0m[0m exposed_port               = 0 [90m-> null[0m[0m
+          [31m-[0m[0m external_enabled           = true [90m-> null[0m[0m
+          [31m-[0m[0m fqdn                       = "ca-consumer.nicewater-0175d82b.southeastasia.azurecontainerapps.io" [90m-> null[0m[0m
+          [31m-[0m[0m target_port                = 8090 [90m-> null[0m[0m
+          [31m-[0m[0m transport                  = "auto" [90m-> null[0m[0m
+            [90m# (1 unchanged attribute hidden)[0m[0m
+
+          [31m-[0m[0m traffic_weight {
+              [31m-[0m[0m latest_revision = true [90m-> null[0m[0m
+              [31m-[0m[0m percentage      = 100 [90m-> null[0m[0m
+                [90m# (2 unchanged attributes hidden)[0m[0m
+            }
+        }
+
+      [31m-[0m[0m registry {
+          [31m-[0m[0m password_secret_name = "acr-password" [90m-> null[0m[0m
+          [31m-[0m[0m server               = "acrrsrv6pgn.azurecr.io" [90m-> null[0m[0m
+          [31m-[0m[0m username             = "acrrsrv6pgn" [90m-> null[0m[0m
+            [90m# (1 unchanged attribute hidden)[0m[0m
+        }
+
+      [31m-[0m[0m secret {
+          # At least one attribute in this block is (or was) sensitive,
+          # so its contents will not be displayed.
+        }
+      [31m-[0m[0m secret {
+          # At least one attribute in this block is (or was) sensitive,
+          # so its contents will not be displayed.
+        }
+      [31m-[0m[0m secret {
+          # At least one attribute in this block is (or was) sensitive,
+          # so its contents will not be displayed.
+        }
+
+      [31m-[0m[0m template {
+          [31m-[0m[0m cooldown_period_in_seconds       = 300 [90m-> null[0m[0m
+          [31m-[0m[0m max_replicas                     = 1 [90m-> null[0m[0m
+          [31m-[0m[0m min_replicas                     = 1 [90m-> null[0m[0m
+          [31m-[0m[0m polling_interval_in_seconds      = 30 [90m-> null[0m[0m
+          [31m-[0m[0m termination_grace_period_seconds = 0 [90m-> null[0m[0m
+            [90m# (1 unchanged attribute hidden)[0m[0m
+
+          [31m-[0m[0m container {
+              [31m-[0m[0m args              = [] [90m-> null[0m[0m
+              [31m-[0m[0m command           = [] [90m-> null[0m[0m
+              [31m-[0m[0m cpu               = 0.25 [90m-> null[0m[0m
+              [31m-[0m[0m ephemeral_storage = "1Gi" [90m-> null[0m[0m
+              [31m-[0m[0m image             = "acrrsrv6pgn.azurecr.io/rsr-consumer:v1" [90m-> null[0m[0m
+              [31m-[0m[0m memory            = "0.5Gi" [90m-> null[0m[0m
+              [31m-[0m[0m name              = "consumer" [90m-> null[0m[0m
+
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "KAFKA_BROKERS" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "ehns-rsr-v6pgn.servicebus.windows.net:9093" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "KAFKA_SASL_PASSWORD" [90m-> null[0m[0m
+                  [31m-[0m[0m secret_name = "eh-connection" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "RABBIT_URL" [90m-> null[0m[0m
+                  [31m-[0m[0m secret_name = "rabbit-url" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+            }
+        }
+    }
+
+[1m  # azurerm_container_app.rabbitmq[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "azurerm_container_app" "rabbitmq" {
+      [31m-[0m[0m container_app_environment_id  = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/managedEnvironments/cae-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m custom_domain_verification_id = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m id                            = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/containerApps/ca-rabbitmq" [90m-> null[0m[0m
+      [31m-[0m[0m latest_revision_fqdn          = "ca-rabbitmq--eesieip.internal.nicewater-0175d82b.southeastasia.azurecontainerapps.io" [90m-> null[0m[0m
+      [31m-[0m[0m latest_revision_name          = "ca-rabbitmq--eesieip" [90m-> null[0m[0m
+      [31m-[0m[0m location                      = "southeastasia" [90m-> null[0m[0m
+      [31m-[0m[0m max_inactive_revisions        = 0 [90m-> null[0m[0m
+      [31m-[0m[0m name                          = "ca-rabbitmq" [90m-> null[0m[0m
+      [31m-[0m[0m outbound_ip_addresses         = [
+          [31m-[0m[0m "20.205.150.1",
+          [31m-[0m[0m "20.205.150.0",
+          [31m-[0m[0m "20.205.150.18",
+          [31m-[0m[0m "20.205.149.225",
+          [31m-[0m[0m "20.247.245.155",
+          [31m-[0m[0m "20.247.245.157",
+          [31m-[0m[0m "20.247.245.153",
+          [31m-[0m[0m "20.247.245.143",
+          [31m-[0m[0m "20.247.246.7",
+          [31m-[0m[0m "20.247.246.1",
+          [31m-[0m[0m "4.144.198.126",
+          [31m-[0m[0m "135.171.164.162",
+          [31m-[0m[0m "57.155.85.16",
+          [31m-[0m[0m "4.145.26.116",
+          [31m-[0m[0m "135.171.218.166",
+          [31m-[0m[0m "4.144.176.1",
+          [31m-[0m[0m "57.158.172.75",
+          [31m-[0m[0m "52.230.52.158",
+          [31m-[0m[0m "57.155.21.1",
+          [31m-[0m[0m "52.230.52.238",
+          [31m-[0m[0m "20.195.106.24",
+          [31m-[0m[0m "57.158.172.49",
+          [31m-[0m[0m "20.247.241.107",
+          [31m-[0m[0m "4.144.196.173",
+          [31m-[0m[0m "57.155.222.3",
+          [31m-[0m[0m "20.6.2.239",
+          [31m-[0m[0m "57.155.85.23",
+          [31m-[0m[0m "20.198.186.233",
+          [31m-[0m[0m "135.171.177.155",
+          [31m-[0m[0m "104.43.99.132",
+          [31m-[0m[0m "40.65.175.184",
+          [31m-[0m[0m "23.98.127.141",
+          [31m-[0m[0m "135.171.44.136",
+          [31m-[0m[0m "4.144.199.147",
+          [31m-[0m[0m "20.24.160.6",
+          [31m-[0m[0m "57.155.21.29",
+          [31m-[0m[0m "135.171.21.87",
+          [31m-[0m[0m "52.230.53.44",
+          [31m-[0m[0m "57.155.85.45",
+          [31m-[0m[0m "135.171.194.33",
+          [31m-[0m[0m "104.43.99.167",
+          [31m-[0m[0m "57.155.222.5",
+          [31m-[0m[0m "135.171.201.97",
+          [31m-[0m[0m "4.144.160.249",
+          [31m-[0m[0m "20.44.240.14",
+          [31m-[0m[0m "20.247.169.50",
+          [31m-[0m[0m "52.253.86.165",
+          [31m-[0m[0m "4.145.28.175",
+          [31m-[0m[0m "135.171.164.170",
+          [31m-[0m[0m "104.43.99.135",
+          [31m-[0m[0m "135.171.194.11",
+          [31m-[0m[0m "20.247.188.205",
+          [31m-[0m[0m "20.198.207.101",
+          [31m-[0m[0m "135.171.194.41",
+          [31m-[0m[0m "20.198.207.47",
+          [31m-[0m[0m "135.171.218.160",
+          [31m-[0m[0m "20.24.165.225",
+          [31m-[0m[0m "57.155.222.11",
+          [31m-[0m[0m "20.247.196.116",
+          [31m-[0m[0m "57.155.85.50",
+          [31m-[0m[0m "23.98.125.21",
+          [31m-[0m[0m "135.171.44.186",
+          [31m-[0m[0m "135.171.45.8",
+          [31m-[0m[0m "57.155.222.17",
+          [31m-[0m[0m "52.230.53.33",
+          [31m-[0m[0m "4.144.199.149",
+          [31m-[0m[0m "20.247.160.101",
+          [31m-[0m[0m "52.139.255.6",
+          [31m-[0m[0m "4.144.199.146",
+          [31m-[0m[0m "52.253.87.12",
+          [31m-[0m[0m "135.171.201.191",
+          [31m-[0m[0m "20.44.249.181",
+          [31m-[0m[0m "20.247.196.108",
+          [31m-[0m[0m "20.24.166.188",
+          [31m-[0m[0m "135.171.201.6",
+          [31m-[0m[0m "40.119.236.13",
+          [31m-[0m[0m "135.171.201.31",
+          [31m-[0m[0m "52.253.87.108",
+          [31m-[0m[0m "57.158.172.76",
+          [31m-[0m[0m "4.144.199.170",
+          [31m-[0m[0m "20.6.114.5",
+          [31m-[0m[0m "4.144.194.224",
+          [31m-[0m[0m "135.171.20.58",
+          [31m-[0m[0m "57.158.128.114",
+          [31m-[0m[0m "20.198.192.118",
+          [31m-[0m[0m "20.6.65.200",
+          [31m-[0m[0m "172.188.250.166",
+          [31m-[0m[0m "4.145.180.29",
+          [31m-[0m[0m "20.205.243.128",
+          [31m-[0m[0m "135.171.228.121",
+          [31m-[0m[0m "20.6.122.234",
+          [31m-[0m[0m "57.155.21.38",
+          [31m-[0m[0m "20.247.161.23",
+          [31m-[0m[0m "4.144.152.12",
+          [31m-[0m[0m "4.144.152.13",
+          [31m-[0m[0m "4.144.236.7",
+          [31m-[0m[0m "20.44.249.198",
+          [31m-[0m[0m "20.6.122.164",
+          [31m-[0m[0m "52.230.53.48",
+          [31m-[0m[0m "4.144.158.251",
+          [31m-[0m[0m "20.198.128.121",
+          [31m-[0m[0m "20.198.128.186",
+          [31m-[0m[0m "20.198.128.64",
+          [31m-[0m[0m "20.198.128.69",
+          [31m-[0m[0m "20.247.207.65",
+          [31m-[0m[0m "20.247.207.75",
+          [31m-[0m[0m "20.247.207.73",
+          [31m-[0m[0m "20.247.207.76",
+          [31m-[0m[0m "20.247.207.60",
+          [31m-[0m[0m "20.247.207.71",
+          [31m-[0m[0m "135.171.22.167",
+          [31m-[0m[0m "20.6.2.247",
+          [31m-[0m[0m "20.6.122.238",
+          [31m-[0m[0m "52.230.53.122",
+          [31m-[0m[0m "20.247.221.232",
+          [31m-[0m[0m "135.171.164.200",
+          [31m-[0m[0m "20.247.196.159",
+          [31m-[0m[0m "4.145.127.221",
+          [31m-[0m[0m "20.6.2.243",
+          [31m-[0m[0m "20.247.241.144",
+          [31m-[0m[0m "57.155.48.15",
+          [31m-[0m[0m "20.247.228.81",
+          [31m-[0m[0m "20.247.221.237",
+          [31m-[0m[0m "20.247.206.74",
+          [31m-[0m[0m "4.144.161.92",
+          [31m-[0m[0m "135.171.202.5",
+          [31m-[0m[0m "20.247.196.166",
+          [31m-[0m[0m "57.155.222.25",
+          [31m-[0m[0m "40.119.233.161",
+          [31m-[0m[0m "4.145.127.234",
+          [31m-[0m[0m "20.44.249.201",
+          [31m-[0m[0m "20.247.228.3",
+          [31m-[0m[0m "57.155.72.59",
+          [31m-[0m[0m "135.171.218.168",
+          [31m-[0m[0m "20.247.196.163",
+          [31m-[0m[0m "104.43.99.205",
+          [31m-[0m[0m "4.144.161.104",
+          [31m-[0m[0m "20.198.190.119",
+          [31m-[0m[0m "20.247.226.251",
+          [31m-[0m[0m "104.43.99.203",
+          [31m-[0m[0m "4.144.249.64",
+          [31m-[0m[0m "4.145.29.76",
+          [31m-[0m[0m "20.247.169.163",
+          [31m-[0m[0m "4.144.161.44",
+          [31m-[0m[0m "20.247.211.226",
+          [31m-[0m[0m "20.195.16.122",
+          [31m-[0m[0m "4.144.161.63",
+          [31m-[0m[0m "20.247.241.149",
+          [31m-[0m[0m "57.155.222.23",
+          [31m-[0m[0m "52.139.255.59",
+          [31m-[0m[0m "135.171.22.175",
+          [31m-[0m[0m "20.44.200.61",
+          [31m-[0m[0m "20.44.200.60",
+          [31m-[0m[0m "135.171.194.89",
+          [31m-[0m[0m "20.247.169.135",
+          [31m-[0m[0m "52.230.54.120",
+          [31m-[0m[0m "4.144.236.15",
+          [31m-[0m[0m "135.171.201.251",
+          [31m-[0m[0m "4.144.161.12",
+          [31m-[0m[0m "52.253.87.167",
+          [31m-[0m[0m "20.247.241.162",
+          [31m-[0m[0m "172.188.192.220",
+          [31m-[0m[0m "4.144.199.177",
+          [31m-[0m[0m "135.171.201.223",
+          [31m-[0m[0m "20.247.221.234",
+          [31m-[0m[0m "20.247.189.25",
+          [31m-[0m[0m "135.171.194.65",
+          [31m-[0m[0m "20.247.225.132",
+          [31m-[0m[0m "57.155.62.95",
+          [31m-[0m[0m "20.44.242.27",
+          [31m-[0m[0m "4.145.28.125",
+          [31m-[0m[0m "135.171.22.172",
+          [31m-[0m[0m "4.145.127.174",
+          [31m-[0m[0m "57.155.21.74",
+          [31m-[0m[0m "4.144.225.52",
+          [31m-[0m[0m "20.6.122.236",
+          [31m-[0m[0m "52.148.116.187",
+          [31m-[0m[0m "135.171.201.214",
+          [31m-[0m[0m "20.6.2.255",
+          [31m-[0m[0m "20.212.129.248",
+          [31m-[0m[0m "20.195.33.1",
+        ] [90m-> null[0m[0m
+      [31m-[0m[0m resource_group_name           = "rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m revision_mode                 = "Single" [90m-> null[0m[0m
+      [31m-[0m[0m tags                          = {
+          [31m-[0m[0m "Ephemeral" = "true"
+          [31m-[0m[0m "ManagedBy" = "terraform"
+          [31m-[0m[0m "Owner"     = "alvieirvansyah"
+          [31m-[0m[0m "Project"   = "rust-stream-relay"
+        } [90m-> null[0m[0m
+      [31m-[0m[0m workload_profile_name         = "Consumption" [90m-> null[0m[0m
+
+      [31m-[0m[0m ingress {
+          [31m-[0m[0m allow_insecure_connections = false [90m-> null[0m[0m
+          [31m-[0m[0m custom_domain              = [] [90m-> null[0m[0m
+          [31m-[0m[0m exposed_port               = 5672 [90m-> null[0m[0m
+          [31m-[0m[0m external_enabled           = false [90m-> null[0m[0m
+          [31m-[0m[0m fqdn                       = "ca-rabbitmq.internal.nicewater-0175d82b.southeastasia.azurecontainerapps.io" [90m-> null[0m[0m
+          [31m-[0m[0m target_port                = 5672 [90m-> null[0m[0m
+          [31m-[0m[0m transport                  = "tcp" [90m-> null[0m[0m
+            [90m# (1 unchanged attribute hidden)[0m[0m
+
+          [31m-[0m[0m traffic_weight {
+              [31m-[0m[0m latest_revision = true [90m-> null[0m[0m
+              [31m-[0m[0m percentage      = 100 [90m-> null[0m[0m
+                [90m# (2 unchanged attributes hidden)[0m[0m
+            }
+        }
+
+      [31m-[0m[0m secret {
+          # At least one attribute in this block is (or was) sensitive,
+          # so its contents will not be displayed.
+        }
+
+      [31m-[0m[0m template {
+          [31m-[0m[0m cooldown_period_in_seconds       = 300 [90m-> null[0m[0m
+          [31m-[0m[0m max_replicas                     = 1 [90m-> null[0m[0m
+          [31m-[0m[0m min_replicas                     = 1 [90m-> null[0m[0m
+          [31m-[0m[0m polling_interval_in_seconds      = 30 [90m-> null[0m[0m
+          [31m-[0m[0m termination_grace_period_seconds = 0 [90m-> null[0m[0m
+            [90m# (1 unchanged attribute hidden)[0m[0m
+
+          [31m-[0m[0m container {
+              [31m-[0m[0m args              = [] [90m-> null[0m[0m
+              [31m-[0m[0m command           = [] [90m-> null[0m[0m
+              [31m-[0m[0m cpu               = 0.5 [90m-> null[0m[0m
+              [31m-[0m[0m ephemeral_storage = "2Gi" [90m-> null[0m[0m
+              [31m-[0m[0m image             = "docker.io/library/rabbitmq:3.13-alpine" [90m-> null[0m[0m
+              [31m-[0m[0m memory            = "1Gi" [90m-> null[0m[0m
+              [31m-[0m[0m name              = "rabbitmq" [90m-> null[0m[0m
+
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "RABBITMQ_DEFAULT_USER" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "rsr" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "RABBITMQ_DEFAULT_PASS" [90m-> null[0m[0m
+                  [31m-[0m[0m secret_name = "rabbit-pass" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+            }
+        }
+    }
+
+[1m  # azurerm_container_app.relay[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "azurerm_container_app" "relay" {
+      [31m-[0m[0m container_app_environment_id  = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/managedEnvironments/cae-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m custom_domain_verification_id = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m id                            = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/containerApps/ca-relay" [90m-> null[0m[0m
+      [31m-[0m[0m latest_revision_fqdn          = "ca-relay--alrfyju.nicewater-0175d82b.southeastasia.azurecontainerapps.io" [90m-> null[0m[0m
+      [31m-[0m[0m latest_revision_name          = "ca-relay--alrfyju" [90m-> null[0m[0m
+      [31m-[0m[0m location                      = "southeastasia" [90m-> null[0m[0m
+      [31m-[0m[0m max_inactive_revisions        = 0 [90m-> null[0m[0m
+      [31m-[0m[0m name                          = "ca-relay" [90m-> null[0m[0m
+      [31m-[0m[0m outbound_ip_addresses         = [
+          [31m-[0m[0m "20.205.150.1",
+          [31m-[0m[0m "20.205.150.0",
+          [31m-[0m[0m "20.205.150.18",
+          [31m-[0m[0m "20.205.149.225",
+          [31m-[0m[0m "20.247.245.155",
+          [31m-[0m[0m "20.247.245.157",
+          [31m-[0m[0m "20.247.245.153",
+          [31m-[0m[0m "20.247.245.143",
+          [31m-[0m[0m "20.247.246.7",
+          [31m-[0m[0m "20.247.246.1",
+          [31m-[0m[0m "4.144.198.126",
+          [31m-[0m[0m "135.171.164.162",
+          [31m-[0m[0m "57.155.85.16",
+          [31m-[0m[0m "4.145.26.116",
+          [31m-[0m[0m "135.171.218.166",
+          [31m-[0m[0m "4.144.176.1",
+          [31m-[0m[0m "57.158.172.75",
+          [31m-[0m[0m "52.230.52.158",
+          [31m-[0m[0m "57.155.21.1",
+          [31m-[0m[0m "52.230.52.238",
+          [31m-[0m[0m "20.195.106.24",
+          [31m-[0m[0m "57.158.172.49",
+          [31m-[0m[0m "20.247.241.107",
+          [31m-[0m[0m "4.144.196.173",
+          [31m-[0m[0m "57.155.222.3",
+          [31m-[0m[0m "20.6.2.239",
+          [31m-[0m[0m "57.155.85.23",
+          [31m-[0m[0m "20.198.186.233",
+          [31m-[0m[0m "135.171.177.155",
+          [31m-[0m[0m "104.43.99.132",
+          [31m-[0m[0m "40.65.175.184",
+          [31m-[0m[0m "23.98.127.141",
+          [31m-[0m[0m "135.171.44.136",
+          [31m-[0m[0m "4.144.199.147",
+          [31m-[0m[0m "20.24.160.6",
+          [31m-[0m[0m "57.155.21.29",
+          [31m-[0m[0m "135.171.21.87",
+          [31m-[0m[0m "52.230.53.44",
+          [31m-[0m[0m "57.155.85.45",
+          [31m-[0m[0m "135.171.194.33",
+          [31m-[0m[0m "104.43.99.167",
+          [31m-[0m[0m "57.155.222.5",
+          [31m-[0m[0m "135.171.201.97",
+          [31m-[0m[0m "4.144.160.249",
+          [31m-[0m[0m "20.44.240.14",
+          [31m-[0m[0m "20.247.169.50",
+          [31m-[0m[0m "52.253.86.165",
+          [31m-[0m[0m "4.145.28.175",
+          [31m-[0m[0m "135.171.164.170",
+          [31m-[0m[0m "104.43.99.135",
+          [31m-[0m[0m "135.171.194.11",
+          [31m-[0m[0m "20.247.188.205",
+          [31m-[0m[0m "20.198.207.101",
+          [31m-[0m[0m "135.171.194.41",
+          [31m-[0m[0m "20.198.207.47",
+          [31m-[0m[0m "135.171.218.160",
+          [31m-[0m[0m "20.24.165.225",
+          [31m-[0m[0m "57.155.222.11",
+          [31m-[0m[0m "20.247.196.116",
+          [31m-[0m[0m "57.155.85.50",
+          [31m-[0m[0m "23.98.125.21",
+          [31m-[0m[0m "135.171.44.186",
+          [31m-[0m[0m "135.171.45.8",
+          [31m-[0m[0m "57.155.222.17",
+          [31m-[0m[0m "52.230.53.33",
+          [31m-[0m[0m "4.144.199.149",
+          [31m-[0m[0m "20.247.160.101",
+          [31m-[0m[0m "52.139.255.6",
+          [31m-[0m[0m "4.144.199.146",
+          [31m-[0m[0m "52.253.87.12",
+          [31m-[0m[0m "135.171.201.191",
+          [31m-[0m[0m "20.44.249.181",
+          [31m-[0m[0m "20.247.196.108",
+          [31m-[0m[0m "20.24.166.188",
+          [31m-[0m[0m "135.171.201.6",
+          [31m-[0m[0m "40.119.236.13",
+          [31m-[0m[0m "135.171.201.31",
+          [31m-[0m[0m "52.253.87.108",
+          [31m-[0m[0m "57.158.172.76",
+          [31m-[0m[0m "4.144.199.170",
+          [31m-[0m[0m "20.6.114.5",
+          [31m-[0m[0m "4.144.194.224",
+          [31m-[0m[0m "135.171.20.58",
+          [31m-[0m[0m "57.158.128.114",
+          [31m-[0m[0m "20.198.192.118",
+          [31m-[0m[0m "20.6.65.200",
+          [31m-[0m[0m "172.188.250.166",
+          [31m-[0m[0m "4.145.180.29",
+          [31m-[0m[0m "20.205.243.128",
+          [31m-[0m[0m "135.171.228.121",
+          [31m-[0m[0m "20.6.122.234",
+          [31m-[0m[0m "57.155.21.38",
+          [31m-[0m[0m "20.247.161.23",
+          [31m-[0m[0m "4.144.152.12",
+          [31m-[0m[0m "4.144.152.13",
+          [31m-[0m[0m "4.144.236.7",
+          [31m-[0m[0m "20.44.249.198",
+          [31m-[0m[0m "20.6.122.164",
+          [31m-[0m[0m "52.230.53.48",
+          [31m-[0m[0m "4.144.158.251",
+          [31m-[0m[0m "20.198.128.121",
+          [31m-[0m[0m "20.198.128.186",
+          [31m-[0m[0m "20.198.128.64",
+          [31m-[0m[0m "20.198.128.69",
+          [31m-[0m[0m "20.247.207.65",
+          [31m-[0m[0m "20.247.207.75",
+          [31m-[0m[0m "20.247.207.73",
+          [31m-[0m[0m "20.247.207.76",
+          [31m-[0m[0m "20.247.207.60",
+          [31m-[0m[0m "20.247.207.71",
+          [31m-[0m[0m "135.171.22.167",
+          [31m-[0m[0m "20.6.2.247",
+          [31m-[0m[0m "20.6.122.238",
+          [31m-[0m[0m "52.230.53.122",
+          [31m-[0m[0m "20.247.221.232",
+          [31m-[0m[0m "135.171.164.200",
+          [31m-[0m[0m "20.247.196.159",
+          [31m-[0m[0m "4.145.127.221",
+          [31m-[0m[0m "20.6.2.243",
+          [31m-[0m[0m "20.247.241.144",
+          [31m-[0m[0m "57.155.48.15",
+          [31m-[0m[0m "20.247.228.81",
+          [31m-[0m[0m "20.247.221.237",
+          [31m-[0m[0m "20.247.206.74",
+          [31m-[0m[0m "4.144.161.92",
+          [31m-[0m[0m "135.171.202.5",
+          [31m-[0m[0m "20.247.196.166",
+          [31m-[0m[0m "57.155.222.25",
+          [31m-[0m[0m "40.119.233.161",
+          [31m-[0m[0m "4.145.127.234",
+          [31m-[0m[0m "20.44.249.201",
+          [31m-[0m[0m "20.247.228.3",
+          [31m-[0m[0m "57.155.72.59",
+          [31m-[0m[0m "135.171.218.168",
+          [31m-[0m[0m "20.247.196.163",
+          [31m-[0m[0m "104.43.99.205",
+          [31m-[0m[0m "4.144.161.104",
+          [31m-[0m[0m "20.198.190.119",
+          [31m-[0m[0m "20.247.226.251",
+          [31m-[0m[0m "104.43.99.203",
+          [31m-[0m[0m "4.144.249.64",
+          [31m-[0m[0m "4.145.29.76",
+          [31m-[0m[0m "20.247.169.163",
+          [31m-[0m[0m "4.144.161.44",
+          [31m-[0m[0m "20.247.211.226",
+          [31m-[0m[0m "20.195.16.122",
+          [31m-[0m[0m "4.144.161.63",
+          [31m-[0m[0m "20.247.241.149",
+          [31m-[0m[0m "57.155.222.23",
+          [31m-[0m[0m "52.139.255.59",
+          [31m-[0m[0m "135.171.22.175",
+          [31m-[0m[0m "20.44.200.61",
+          [31m-[0m[0m "20.44.200.60",
+          [31m-[0m[0m "135.171.194.89",
+          [31m-[0m[0m "20.247.169.135",
+          [31m-[0m[0m "52.230.54.120",
+          [31m-[0m[0m "4.144.236.15",
+          [31m-[0m[0m "135.171.201.251",
+          [31m-[0m[0m "4.144.161.12",
+          [31m-[0m[0m "52.253.87.167",
+          [31m-[0m[0m "20.247.241.162",
+          [31m-[0m[0m "172.188.192.220",
+          [31m-[0m[0m "4.144.199.177",
+          [31m-[0m[0m "135.171.201.223",
+          [31m-[0m[0m "20.247.221.234",
+          [31m-[0m[0m "20.247.189.25",
+          [31m-[0m[0m "135.171.194.65",
+          [31m-[0m[0m "20.247.225.132",
+          [31m-[0m[0m "57.155.62.95",
+          [31m-[0m[0m "20.44.242.27",
+          [31m-[0m[0m "4.145.28.125",
+          [31m-[0m[0m "135.171.22.172",
+          [31m-[0m[0m "4.145.127.174",
+          [31m-[0m[0m "57.155.21.74",
+          [31m-[0m[0m "4.144.225.52",
+          [31m-[0m[0m "20.6.122.236",
+          [31m-[0m[0m "52.148.116.187",
+          [31m-[0m[0m "135.171.201.214",
+          [31m-[0m[0m "20.6.2.255",
+          [31m-[0m[0m "20.212.129.248",
+          [31m-[0m[0m "20.195.33.1",
+        ] [90m-> null[0m[0m
+      [31m-[0m[0m resource_group_name           = "rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m revision_mode                 = "Single" [90m-> null[0m[0m
+      [31m-[0m[0m tags                          = {
+          [31m-[0m[0m "Ephemeral" = "true"
+          [31m-[0m[0m "ManagedBy" = "terraform"
+          [31m-[0m[0m "Owner"     = "alvieirvansyah"
+          [31m-[0m[0m "Project"   = "rust-stream-relay"
+        } [90m-> null[0m[0m
+      [31m-[0m[0m workload_profile_name         = "Consumption" [90m-> null[0m[0m
+
+      [31m-[0m[0m ingress {
+          [31m-[0m[0m allow_insecure_connections = false [90m-> null[0m[0m
+          [31m-[0m[0m custom_domain              = [] [90m-> null[0m[0m
+          [31m-[0m[0m exposed_port               = 0 [90m-> null[0m[0m
+          [31m-[0m[0m external_enabled           = true [90m-> null[0m[0m
+          [31m-[0m[0m fqdn                       = "ca-relay.nicewater-0175d82b.southeastasia.azurecontainerapps.io" [90m-> null[0m[0m
+          [31m-[0m[0m target_port                = 8080 [90m-> null[0m[0m
+          [31m-[0m[0m transport                  = "auto" [90m-> null[0m[0m
+            [90m# (1 unchanged attribute hidden)[0m[0m
+
+          [31m-[0m[0m traffic_weight {
+              [31m-[0m[0m latest_revision = true [90m-> null[0m[0m
+              [31m-[0m[0m percentage      = 100 [90m-> null[0m[0m
+                [90m# (2 unchanged attributes hidden)[0m[0m
+            }
+        }
+
+      [31m-[0m[0m registry {
+          [31m-[0m[0m password_secret_name = "acr-password" [90m-> null[0m[0m
+          [31m-[0m[0m server               = "acrrsrv6pgn.azurecr.io" [90m-> null[0m[0m
+          [31m-[0m[0m username             = "acrrsrv6pgn" [90m-> null[0m[0m
+            [90m# (1 unchanged attribute hidden)[0m[0m
+        }
+
+      [31m-[0m[0m secret {
+          # At least one attribute in this block is (or was) sensitive,
+          # so its contents will not be displayed.
+        }
+      [31m-[0m[0m secret {
+          # At least one attribute in this block is (or was) sensitive,
+          # so its contents will not be displayed.
+        }
+      [31m-[0m[0m secret {
+          # At least one attribute in this block is (or was) sensitive,
+          # so its contents will not be displayed.
+        }
+
+      [31m-[0m[0m template {
+          [31m-[0m[0m cooldown_period_in_seconds       = 300 [90m-> null[0m[0m
+          [31m-[0m[0m max_replicas                     = 1 [90m-> null[0m[0m
+          [31m-[0m[0m min_replicas                     = 1 [90m-> null[0m[0m
+          [31m-[0m[0m polling_interval_in_seconds      = 30 [90m-> null[0m[0m
+          [31m-[0m[0m termination_grace_period_seconds = 0 [90m-> null[0m[0m
+            [90m# (1 unchanged attribute hidden)[0m[0m
+
+          [31m-[0m[0m container {
+              [31m-[0m[0m args              = [] [90m-> null[0m[0m
+              [31m-[0m[0m command           = [] [90m-> null[0m[0m
+              [31m-[0m[0m cpu               = 0.25 [90m-> null[0m[0m
+              [31m-[0m[0m ephemeral_storage = "1Gi" [90m-> null[0m[0m
+              [31m-[0m[0m image             = "acrrsrv6pgn.azurecr.io/rsr-relay:v1" [90m-> null[0m[0m
+              [31m-[0m[0m memory            = "0.5Gi" [90m-> null[0m[0m
+              [31m-[0m[0m name              = "relay-b" [90m-> null[0m[0m
+
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "NODE" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "relay-b" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "GRPC_ADDR" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "127.0.0.1:50052" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "HTTP_ADDR" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "127.0.0.1:8081" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "QUIC_LISTEN" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "127.0.0.1:4433" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "RABBIT_URL" [90m-> null[0m[0m
+                  [31m-[0m[0m secret_name = "rabbit-url" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+            }
+          [31m-[0m[0m container {
+              [31m-[0m[0m args              = [] [90m-> null[0m[0m
+              [31m-[0m[0m command           = [] [90m-> null[0m[0m
+              [31m-[0m[0m cpu               = 0.25 [90m-> null[0m[0m
+              [31m-[0m[0m ephemeral_storage = "1Gi" [90m-> null[0m[0m
+              [31m-[0m[0m image             = "acrrsrv6pgn.azurecr.io/rsr-relay:v1" [90m-> null[0m[0m
+              [31m-[0m[0m memory            = "0.5Gi" [90m-> null[0m[0m
+              [31m-[0m[0m name              = "relay-a" [90m-> null[0m[0m
+
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "NODE" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "relay-a" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "PEER_QUIC" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "127.0.0.1:4433" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "PEER_GRPC" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "http://127.0.0.1:50052" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "FORWARD_DUP_EVERY" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "10" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "KAFKA_BROKERS" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "ehns-rsr-v6pgn.servicebus.windows.net:9093" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "KAFKA_SASL_PASSWORD" [90m-> null[0m[0m
+                  [31m-[0m[0m secret_name = "eh-connection" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+              [31m-[0m[0m env {
+                  [31m-[0m[0m name        = "CONSUMER_URL" [90m-> null[0m[0m
+                  [31m-[0m[0m value       = "http://ca-consumer" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+            }
+        }
+    }
+
+[1m  # azurerm_container_app_environment.env[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "azurerm_container_app_environment" "env" {
+      [31m-[0m[0m custom_domain_verification_id               = "B81B2AF2819407C2CD8A229C903567A1C3012624E154336B7EFDCC8905031C65" [90m-> null[0m[0m
+      [31m-[0m[0m default_domain                              = "nicewater-0175d82b.southeastasia.azurecontainerapps.io" [90m-> null[0m[0m
+      [31m-[0m[0m id                                          = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/managedEnvironments/cae-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m internal_load_balancer_enabled              = false [90m-> null[0m[0m
+      [31m-[0m[0m location                                    = "southeastasia" [90m-> null[0m[0m
+      [31m-[0m[0m log_analytics_workspace_id                  = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.OperationalInsights/workspaces/log-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m logs_destination                            = "log-analytics" [90m-> null[0m[0m
+      [31m-[0m[0m mutual_tls_enabled                          = false [90m-> null[0m[0m
+      [31m-[0m[0m name                                        = "cae-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m public_network_access                       = "Enabled" [90m-> null[0m[0m
+      [31m-[0m[0m resource_group_name                         = "rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m static_ip_address                           = "20.195.59.148" [90m-> null[0m[0m
+      [31m-[0m[0m tags                                        = {
+          [31m-[0m[0m "Ephemeral" = "true"
+          [31m-[0m[0m "ManagedBy" = "terraform"
+          [31m-[0m[0m "Owner"     = "alvieirvansyah"
+          [31m-[0m[0m "Project"   = "rust-stream-relay"
+        } [90m-> null[0m[0m
+      [31m-[0m[0m zone_redundancy_enabled                     = false [90m-> null[0m[0m
+        [90m# (6 unchanged attributes hidden)[0m[0m
+
+      [31m-[0m[0m workload_profile {
+          [31m-[0m[0m maximum_count         = 0 [90m-> null[0m[0m
+          [31m-[0m[0m minimum_count         = 0 [90m-> null[0m[0m
+          [31m-[0m[0m name                  = "Consumption" [90m-> null[0m[0m
+          [31m-[0m[0m workload_profile_type = "Consumption" [90m-> null[0m[0m
+        }
+    }
+
+[1m  # azurerm_container_registry.acr[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "azurerm_container_registry" "acr" {
+      [31m-[0m[0m admin_enabled                                = true [90m-> null[0m[0m
+      [31m-[0m[0m admin_password                               = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m admin_username                               = "acrrsrv6pgn" [90m-> null[0m[0m
+      [31m-[0m[0m anonymous_pull_enabled                       = false [90m-> null[0m[0m
+      [31m-[0m[0m azuread_authentication_as_arm_policy_enabled = true [90m-> null[0m[0m
+      [31m-[0m[0m data_endpoint_enabled                        = false [90m-> null[0m[0m
+      [31m-[0m[0m data_endpoint_host_names                     = [] [90m-> null[0m[0m
+      [31m-[0m[0m encryption                                   = [] [90m-> null[0m[0m
+      [31m-[0m[0m export_policy_enabled                        = true [90m-> null[0m[0m
+      [31m-[0m[0m id                                           = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.ContainerRegistry/registries/acrrsrv6pgn" [90m-> null[0m[0m
+      [31m-[0m[0m location                                     = "southeastasia" [90m-> null[0m[0m
+      [31m-[0m[0m login_server                                 = "acrrsrv6pgn.azurecr.io" [90m-> null[0m[0m
+      [31m-[0m[0m name                                         = "acrrsrv6pgn" [90m-> null[0m[0m
+      [31m-[0m[0m network_rule_bypass_for_tasks_enabled        = false [90m-> null[0m[0m
+      [31m-[0m[0m network_rule_bypass_option                   = "AzureServices" [90m-> null[0m[0m
+      [31m-[0m[0m network_rule_set                             = [] [90m-> null[0m[0m
+      [31m-[0m[0m public_network_access_enabled                = true [90m-> null[0m[0m
+      [31m-[0m[0m quarantine_policy_enabled                    = false [90m-> null[0m[0m
+      [31m-[0m[0m resource_group_name                          = "rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m retention_policy_in_days                     = 0 [90m-> null[0m[0m
+      [31m-[0m[0m role_assignment_mode                         = "LegacyRegistryPermissions" [90m-> null[0m[0m
+      [31m-[0m[0m sku                                          = "Basic" [90m-> null[0m[0m
+      [31m-[0m[0m tags                                         = {
+          [31m-[0m[0m "Ephemeral" = "true"
+          [31m-[0m[0m "ManagedBy" = "terraform"
+          [31m-[0m[0m "Owner"     = "alvieirvansyah"
+          [31m-[0m[0m "Project"   = "rust-stream-relay"
+        } [90m-> null[0m[0m
+      [31m-[0m[0m trust_policy_enabled                         = false [90m-> null[0m[0m
+      [31m-[0m[0m zone_redundancy_enabled                      = false [90m-> null[0m[0m
+    }
+
+[1m  # azurerm_eventhub.events[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "azurerm_eventhub" "events" {
+      [31m-[0m[0m id                  = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.EventHub/namespaces/ehns-rsr-v6pgn/eventhubs/relay.events" [90m-> null[0m[0m
+      [31m-[0m[0m message_retention   = 1 [90m-> null[0m[0m
+      [31m-[0m[0m name                = "relay.events" [90m-> null[0m[0m
+      [31m-[0m[0m namespace_id        = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.EventHub/namespaces/ehns-rsr-v6pgn" [90m-> null[0m[0m
+      [31m-[0m[0m namespace_name      = "ehns-rsr-v6pgn" [90m-> null[0m[0m
+      [31m-[0m[0m partition_count     = 2 [90m-> null[0m[0m
+      [31m-[0m[0m partition_ids       = [
+          [31m-[0m[0m "0",
+          [31m-[0m[0m "1",
+        ] [90m-> null[0m[0m
+      [31m-[0m[0m resource_group_name = "rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m status              = "Active" [90m-> null[0m[0m
+
+      [31m-[0m[0m retention_description {
+          [31m-[0m[0m cleanup_policy                    = "Delete" [90m-> null[0m[0m
+          [31m-[0m[0m retention_time_in_hours           = 24 [90m-> null[0m[0m
+          [31m-[0m[0m tombstone_retention_time_in_hours = 0 [90m-> null[0m[0m
+        }
+    }
+
+[1m  # azurerm_eventhub_namespace.eh[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "azurerm_eventhub_namespace" "eh" {
+      [31m-[0m[0m auto_inflate_enabled                      = false [90m-> null[0m[0m
+      [31m-[0m[0m capacity                                  = 1 [90m-> null[0m[0m
+      [31m-[0m[0m default_primary_connection_string         = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m default_primary_key                       = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m default_secondary_connection_string       = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m default_secondary_key                     = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m id                                        = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.EventHub/namespaces/ehns-rsr-v6pgn" [90m-> null[0m[0m
+      [31m-[0m[0m local_authentication_enabled              = true [90m-> null[0m[0m
+      [31m-[0m[0m location                                  = "southeastasia" [90m-> null[0m[0m
+      [31m-[0m[0m maximum_throughput_units                  = 0 [90m-> null[0m[0m
+      [31m-[0m[0m minimum_tls_version                       = "1.2" [90m-> null[0m[0m
+      [31m-[0m[0m name                                      = "ehns-rsr-v6pgn" [90m-> null[0m[0m
+      [31m-[0m[0m network_rulesets                          = [
+          [31m-[0m[0m {
+              [31m-[0m[0m default_action                 = "Allow"
+              [31m-[0m[0m ip_rule                        = []
+              [31m-[0m[0m public_network_access_enabled  = true
+              [31m-[0m[0m trusted_service_access_enabled = false
+              [31m-[0m[0m virtual_network_rule           = []
+            },
+        ] [90m-> null[0m[0m
+      [31m-[0m[0m public_network_access_enabled             = true [90m-> null[0m[0m
+      [31m-[0m[0m resource_group_name                       = "rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m sku                                       = "Standard" [90m-> null[0m[0m
+      [31m-[0m[0m tags                                      = {
+          [31m-[0m[0m "Ephemeral" = "true"
+          [31m-[0m[0m "ManagedBy" = "terraform"
+          [31m-[0m[0m "Owner"     = "alvieirvansyah"
+          [31m-[0m[0m "Project"   = "rust-stream-relay"
+        } [90m-> null[0m[0m
+        [90m# (3 unchanged attributes hidden)[0m[0m
+    }
+
+[1m  # azurerm_eventhub_namespace_authorization_rule.relay[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "azurerm_eventhub_namespace_authorization_rule" "relay" {
+      [31m-[0m[0m id                                = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.EventHub/namespaces/ehns-rsr-v6pgn/authorizationRules/relay" [90m-> null[0m[0m
+      [31m-[0m[0m listen                            = true [90m-> null[0m[0m
+      [31m-[0m[0m manage                            = false [90m-> null[0m[0m
+      [31m-[0m[0m name                              = "relay" [90m-> null[0m[0m
+      [31m-[0m[0m namespace_name                    = "ehns-rsr-v6pgn" [90m-> null[0m[0m
+      [31m-[0m[0m primary_connection_string         = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m primary_key                       = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m resource_group_name               = "rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m secondary_connection_string       = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m secondary_key                     = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m send                              = true [90m-> null[0m[0m
+        [90m# (2 unchanged attributes hidden)[0m[0m
+    }
+
+[1m  # azurerm_log_analytics_workspace.law[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "azurerm_log_analytics_workspace" "law" {
+      [31m-[0m[0m allow_resource_only_permissions         = true [90m-> null[0m[0m
+      [31m-[0m[0m cmk_for_query_forced                    = false [90m-> null[0m[0m
+      [31m-[0m[0m daily_quota_gb                          = -1 [90m-> null[0m[0m
+      [31m-[0m[0m id                                      = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.OperationalInsights/workspaces/log-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m immediate_data_purge_on_30_days_enabled = false [90m-> null[0m[0m
+      [31m-[0m[0m internet_ingestion_enabled              = true [90m-> null[0m[0m
+      [31m-[0m[0m internet_query_enabled                  = true [90m-> null[0m[0m
+      [31m-[0m[0m local_authentication_disabled           = false [90m-> null[0m[0m
+      [31m-[0m[0m local_authentication_enabled            = true [90m-> null[0m[0m
+      [31m-[0m[0m location                                = "southeastasia" [90m-> null[0m[0m
+      [31m-[0m[0m name                                    = "log-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m primary_shared_key                      = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m resource_group_name                     = "rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m retention_in_days                       = 30 [90m-> null[0m[0m
+      [31m-[0m[0m secondary_shared_key                    = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m sku                                     = "PerGB2018" [90m-> null[0m[0m
+      [31m-[0m[0m tags                                    = {
+          [31m-[0m[0m "Ephemeral" = "true"
+          [31m-[0m[0m "ManagedBy" = "terraform"
+          [31m-[0m[0m "Owner"     = "alvieirvansyah"
+          [31m-[0m[0m "Project"   = "rust-stream-relay"
+        } [90m-> null[0m[0m
+      [31m-[0m[0m workspace_id                            = "f0db88e2-c778-4702-859f-62df1d8a1d04" [90m-> null[0m[0m
+        [90m# (1 unchanged attribute hidden)[0m[0m
+    }
+
+[1m  # azurerm_resource_group.rg[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "azurerm_resource_group" "rg" {
+      [31m-[0m[0m id         = "/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m location   = "southeastasia" [90m-> null[0m[0m
+      [31m-[0m[0m name       = "rg-rust-stream-relay" [90m-> null[0m[0m
+      [31m-[0m[0m tags       = {
+          [31m-[0m[0m "Ephemeral" = "true"
+          [31m-[0m[0m "ManagedBy" = "terraform"
+          [31m-[0m[0m "Owner"     = "alvieirvansyah"
+          [31m-[0m[0m "Project"   = "rust-stream-relay"
+        } [90m-> null[0m[0m
+        [90m# (1 unchanged attribute hidden)[0m[0m
+    }
+
+[1m  # random_password.rabbit[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "random_password" "rabbit" {
+      [31m-[0m[0m bcrypt_hash = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m id          = "none" [90m-> null[0m[0m
+      [31m-[0m[0m length      = 24 [90m-> null[0m[0m
+      [31m-[0m[0m lower       = true [90m-> null[0m[0m
+      [31m-[0m[0m min_lower   = 0 [90m-> null[0m[0m
+      [31m-[0m[0m min_numeric = 0 [90m-> null[0m[0m
+      [31m-[0m[0m min_special = 0 [90m-> null[0m[0m
+      [31m-[0m[0m min_upper   = 0 [90m-> null[0m[0m
+      [31m-[0m[0m number      = true [90m-> null[0m[0m
+      [31m-[0m[0m numeric     = true [90m-> null[0m[0m
+      [31m-[0m[0m result      = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m special     = false [90m-> null[0m[0m
+      [31m-[0m[0m upper       = true [90m-> null[0m[0m
+    }
+
+[1m  # random_string.suffix[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "random_string" "suffix" {
+      [31m-[0m[0m id          = "v6pgn" [90m-> null[0m[0m
+      [31m-[0m[0m length      = 5 [90m-> null[0m[0m
+      [31m-[0m[0m lower       = true [90m-> null[0m[0m
+      [31m-[0m[0m min_lower   = 0 [90m-> null[0m[0m
+      [31m-[0m[0m min_numeric = 0 [90m-> null[0m[0m
+      [31m-[0m[0m min_special = 0 [90m-> null[0m[0m
+      [31m-[0m[0m min_upper   = 0 [90m-> null[0m[0m
+      [31m-[0m[0m number      = true [90m-> null[0m[0m
+      [31m-[0m[0m numeric     = true [90m-> null[0m[0m
+      [31m-[0m[0m result      = "v6pgn" [90m-> null[0m[0m
+      [31m-[0m[0m special     = false [90m-> null[0m[0m
+      [31m-[0m[0m upper       = false [90m-> null[0m[0m
+    }
+
+[1mPlan:[0m [0m0 to add, 0 to change, 12 to destroy.
+
+Changes to Outputs:
+  [31m-[0m[0m acr_login_server   = "acrrsrv6pgn.azurecr.io" [90m-> null[0m[0m
+  [31m-[0m[0m acr_name           = "acrrsrv6pgn" [90m-> null[0m[0m
+  [31m-[0m[0m consumer_url       = "https://ca-consumer.nicewater-0175d82b.southeastasia.azurecontainerapps.io" [90m-> null[0m[0m
+  [31m-[0m[0m eventhub_namespace = "ehns-rsr-v6pgn" [90m-> null[0m[0m
+  [31m-[0m[0m relay_url          = "https://ca-relay.nicewater-0175d82b.southeastasia.azurecontainerapps.io" [90m-> null[0m[0m
+  [31m-[0m[0m resource_group     = "rg-rust-stream-relay" [90m-> null[0m[0m
+[0m[1mazurerm_container_app.consumer: Destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/containerApps/ca-consumer][0m[0m
+[0m[1mazurerm_container_app.relay: Destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/containerApps/ca-relay][0m[0m
+[0m[1mazurerm_container_app.consumer: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...icrosoft.App/containerApps/ca-consumer, 00m10s elapsed][0m[0m
+[0m[1mazurerm_container_app.relay: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...s/Microsoft.App/containerApps/ca-relay, 00m10s elapsed][0m[0m
+[0m[1mazurerm_container_app.relay: Destruction complete after 11s[0m
+[0m[1mazurerm_container_app.consumer: Destruction complete after 11s[0m
+[0m[1mazurerm_eventhub_namespace_authorization_rule.relay: Destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.EventHub/namespaces/ehns-rsr-v6pgn/authorizationRules/relay][0m[0m
+[0m[1mazurerm_eventhub.events: Destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.EventHub/namespaces/ehns-rsr-v6pgn/eventhubs/relay.events][0m[0m
+[0m[1mazurerm_container_registry.acr: Destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.ContainerRegistry/registries/acrrsrv6pgn][0m[0m
+[0m[1mazurerm_container_app.rabbitmq: Destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/containerApps/ca-rabbitmq][0m[0m
+[0m[1mazurerm_eventhub.events: Destruction complete after 1s[0m
+[0m[1mazurerm_eventhub_namespace_authorization_rule.relay: Destruction complete after 6s[0m
+[0m[1mazurerm_eventhub_namespace.eh: Destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.EventHub/namespaces/ehns-rsr-v6pgn][0m[0m
+[0m[1mazurerm_container_registry.acr: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...ntainerRegistry/registries/acrrsrv6pgn, 00m10s elapsed][0m[0m
+[0m[1mazurerm_container_app.rabbitmq: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...icrosoft.App/containerApps/ca-rabbitmq, 00m10s elapsed][0m[0m
+[0m[1mazurerm_container_registry.acr: Destruction complete after 11s[0m
+[0m[1mazurerm_eventhub_namespace.eh: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...oft.EventHub/namespaces/ehns-rsr-v6pgn, 00m10s elapsed][0m[0m
+[0m[1mazurerm_eventhub_namespace.eh: Destruction complete after 11s[0m
+[0m[1mrandom_string.suffix: Destroying... [id=v6pgn][0m[0m
+[0m[1mrandom_string.suffix: Destruction complete after 0s[0m
+[0m[1mazurerm_container_app.rabbitmq: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...icrosoft.App/containerApps/ca-rabbitmq, 00m20s elapsed][0m[0m
+[0m[1mazurerm_container_app.rabbitmq: Destruction complete after 21s[0m
+[0m[1mrandom_password.rabbit: Destroying... [id=none][0m[0m
+[0m[1mazurerm_container_app_environment.env: Destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.App/managedEnvironments/cae-rust-stream-relay][0m[0m
+[0m[1mrandom_password.rabbit: Destruction complete after 0s[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 00m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 00m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 00m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 00m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 00m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 01m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 01m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 01m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 01m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 01m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 01m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 02m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 02m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 02m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 02m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 02m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 02m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 03m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 03m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 03m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 03m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 03m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 03m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 04m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 04m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 04m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 04m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 04m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 04m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 05m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 05m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 05m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 05m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 05m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 05m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 06m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 06m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 06m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 06m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 06m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 06m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 07m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 07m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 07m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 07m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 07m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 07m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 08m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 08m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 08m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 08m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 08m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 08m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 09m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 09m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 09m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 09m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 09m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 09m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 10m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 10m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 10m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 10m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 10m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 10m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 11m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 11m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 11m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 11m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 11m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 11m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 12m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 12m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 12m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 12m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 12m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 12m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 13m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 13m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 13m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 13m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 13m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 13m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 14m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 14m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 14m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 14m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 14m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 14m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 15m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 15m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 15m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 15m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 15m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 15m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 16m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 16m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 16m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 16m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 16m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 16m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 17m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 17m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 17m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 17m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 17m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 17m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 18m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 18m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 18m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 18m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 18m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 18m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 19m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 19m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 19m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 19m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 19m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 19m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 20m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 20m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 20m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 20m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 20m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 20m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 21m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 21m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 21m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 21m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 21m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 21m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 22m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 22m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 22m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 22m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 22m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 22m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 23m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 23m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 23m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 23m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 23m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 23m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 24m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 24m10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 24m20s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 24m30s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 24m40s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 24m50s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...agedEnvironments/cae-rust-stream-relay, 25m00s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.env: Destruction complete after 25m7s[0m
+[0m[1mazurerm_log_analytics_workspace.law: Destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay/providers/Microsoft.OperationalInsights/workspaces/log-rust-stream-relay][0m[0m
+[0m[1mazurerm_log_analytics_workspace.law: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...ights/workspaces/log-rust-stream-relay, 00m10s elapsed][0m[0m
+[0m[1mazurerm_log_analytics_workspace.law: Destruction complete after 11s[0m
+[0m[1mazurerm_resource_group.rg: Destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-98084d362492/resourceGroups/rg-rust-stream-relay][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 00m10s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 00m20s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 00m30s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 00m40s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 00m50s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 01m00s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 01m10s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 01m20s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 01m30s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 01m40s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Still destroying... [id=/subscriptions/46a18613-09c8-4c28-b215-...92/resourceGroups/rg-rust-stream-relay, 01m50s elapsed][0m[0m
+[0m[1mazurerm_resource_group.rg: Destruction complete after 1m54s[0m
+[0m[1m[32m
+Destroy complete! Resources: 12 destroyed.[0m
+destroy end 2026-12-08T15:34:19Z; group exists: false
+[0mEither you have not created any objects yet or the existing objects were
+already deleted outside of Terraform.
+[0m[1m[32m
+Destroy complete! Resources: 0 destroyed.[0m
+purging soft-deleted Log Analytics workspace
+destroy end 2026-12-08T15:38:23Z; group exists: false

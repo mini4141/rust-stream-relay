@@ -1,0 +1,9 @@
+verify-destroyed 2026-12-08T15:38:28Z (subscription id redacted)
+ok    resource group rg-rust-stream-relay exists: false
+ok    Event Hubs namespaces: none
+ok    Container Apps environments: none
+ok    Container Apps: none
+ok    Container registries: none
+ok    Any resource tagged Project=rust-stream-relay: none
+ok    Log Analytics workspaces (incl. soft-deleted): none
+RESULT: nothing billable left

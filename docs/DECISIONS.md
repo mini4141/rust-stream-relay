@@ -14,3 +14,6 @@ One line each: date, decision, reason.
 - 2026-12-08 QUIC uses a throwaway self-signed certificate that the client accepts without checking. Reason: PKI is out of scope; the link is still encrypted.
 - 2026-12-08 Log Analytics retention 30 days (service minimum); the workspace is destroyed with the group and purged on destroy.
 - 2026-12-08 Cloud screenshots are rendered from the public relay page (counters) and CLI output; there is no console login.
+- 2026-12-08 The Terraform destroy of the Container Apps environment is slow (about 20 minutes), so the resource group was deleted in parallel; `destroy.sh` now also purges the soft-deleted Log Analytics workspace (recreate group, recover, force delete), which `verify-destroyed.sh` checks.
+- 2026-12-08 The startup log no longer prints the config (it held broker credentials); `Config` has no `Debug` impl so it cannot be logged by accident.
+- 2026-12-08 The view's "counts match" badge compares deltas since the page was opened, so a restart of one component does not skew it.
