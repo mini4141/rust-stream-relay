@@ -3,15 +3,15 @@
 relay_forward_seconds_bucket{node="relay-a",le="0.0005"} 0
 relay_forward_seconds_bucket{node="relay-a",le="0.001"} 0
 relay_forward_seconds_bucket{node="relay-a",le="0.0025"} 0
-relay_forward_seconds_bucket{node="relay-a",le="0.005"} 100
-relay_forward_seconds_bucket{node="relay-a",le="0.01"} 813
-relay_forward_seconds_bucket{node="relay-a",le="0.025"} 2531
-relay_forward_seconds_bucket{node="relay-a",le="0.05"} 2958
-relay_forward_seconds_bucket{node="relay-a",le="0.1"} 2991
+relay_forward_seconds_bucket{node="relay-a",le="0.005"} 91
+relay_forward_seconds_bucket{node="relay-a",le="0.01"} 1077
+relay_forward_seconds_bucket{node="relay-a",le="0.025"} 2527
+relay_forward_seconds_bucket{node="relay-a",le="0.05"} 2941
+relay_forward_seconds_bucket{node="relay-a",le="0.1"} 3001
 relay_forward_seconds_bucket{node="relay-a",le="0.25"} 3001
 relay_forward_seconds_bucket{node="relay-a",le="1"} 3001
 relay_forward_seconds_bucket{node="relay-a",le="+Inf"} 3001
-relay_forward_seconds_sum{node="relay-a"} 51.51757090700004
+relay_forward_seconds_sum{node="relay-a"} 47.118716607999886
 relay_forward_seconds_count{node="relay-a"} 3001
 # HELP relay_messages_deduped_total Redeliveries dropped by id
 # TYPE relay_messages_deduped_total counter

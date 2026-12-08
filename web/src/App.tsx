@@ -21,6 +21,7 @@ export function App() {
   const [busy, setBusy] = useState(false);
   const [last, setLast] = useState<string>("");
   const prev = useRef<Snapshot | null>(null);
+  const base = useRef<Snapshot | null>(null);
 
   useEffect(() => {
     const es = new EventSource("/api/events");
@@ -31,6 +32,7 @@ export function App() {
         const d = (s.nodes[0]?.received ?? 0) - (p.nodes[0]?.received ?? 0);
         setRate(Math.round((d * 1000) / (s.ts - p.ts)));
       }
+      if (!base.current) base.current = s;
       prev.current = s;
       setSnap(s);
     };
@@ -52,13 +54,21 @@ export function App() {
   const b = snap?.nodes.find((n) => n.node.endsWith("b"));
   const kafka = snap?.consumer?.kafka ?? empty;
   const rabbit = snap?.consumer?.rabbitmq ?? empty;
-  const match = !!a && !!b && a.forwarded > 0 && a.forwarded === b.received && kafka.unique === a.received && rabbit.unique === b.received;
+  // Compare what arrived since this page was opened, so restarts of one component do not skew the check.
+  const b0 = base.current;
+  const d = (cur?: number, old?: number) => (cur ?? 0) - (old ?? 0);
+  const dA = d(a?.received, b0?.nodes[0]?.received);
+  const dFwd = d(a?.forwarded, b0?.nodes[0]?.forwarded);
+  const dB = d(b?.received, b0?.nodes[1]?.received);
+  const dK = d(kafka.unique, b0?.consumer?.kafka.unique);
+  const dR = d(rabbit.unique, b0?.consumer?.rabbitmq.unique);
+  const match = dA > 0 && dA === dFwd && dA === dB && dA === dK && dA === dR;
 
   return (
     <main>
       <header>
         <h1>Rust Stream Relay</h1>
-        <span className={match ? "badge ok" : "badge"} data-testid="match">{match ? "counts match" : "counts differ or idle"}</span>
+        <span className={match ? "badge ok" : "badge"} data-testid="match">{match ? "counts match" : dA > 0 ? "settling" : "idle"}</span>
         <span className="rate" data-testid="throughput">{rate} msg/s</span>
         <button onClick={send} disabled={busy}>{busy ? "Sending…" : "Send 1,000 into relay A"}</button>
       </header>
