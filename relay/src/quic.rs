@@ -103,7 +103,7 @@ pub async fn serve(endpoint: Endpoint, node: Arc<Node>) {
                         let msg = framing::read_frame(&mut recv).await?;
                         node.ingest(msg, Source::Quic).await?;
                         send.write_all(&[1]).await?;
-                        send.finish()?;
+                        let _ = send.finish(); // the peer may already have read the ack and closed its side
                         anyhow::Ok(())
                     }
                     .await;

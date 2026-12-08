@@ -3,28 +3,28 @@
 relay_forward_seconds_bucket{node="relay-a",le="0.0005"} 0
 relay_forward_seconds_bucket{node="relay-a",le="0.001"} 0
 relay_forward_seconds_bucket{node="relay-a",le="0.0025"} 0
-relay_forward_seconds_bucket{node="relay-a",le="0.005"} 74
-relay_forward_seconds_bucket{node="relay-a",le="0.01"} 1782
-relay_forward_seconds_bucket{node="relay-a",le="0.025"} 3912
-relay_forward_seconds_bucket{node="relay-a",le="0.05"} 3981
-relay_forward_seconds_bucket{node="relay-a",le="0.1"} 4001
-relay_forward_seconds_bucket{node="relay-a",le="0.25"} 4001
-relay_forward_seconds_bucket{node="relay-a",le="1"} 4001
-relay_forward_seconds_bucket{node="relay-a",le="+Inf"} 4001
-relay_forward_seconds_sum{node="relay-a"} 45.19868124600009
-relay_forward_seconds_count{node="relay-a"} 4001
+relay_forward_seconds_bucket{node="relay-a",le="0.005"} 100
+relay_forward_seconds_bucket{node="relay-a",le="0.01"} 813
+relay_forward_seconds_bucket{node="relay-a",le="0.025"} 2531
+relay_forward_seconds_bucket{node="relay-a",le="0.05"} 2958
+relay_forward_seconds_bucket{node="relay-a",le="0.1"} 2991
+relay_forward_seconds_bucket{node="relay-a",le="0.25"} 3001
+relay_forward_seconds_bucket{node="relay-a",le="1"} 3001
+relay_forward_seconds_bucket{node="relay-a",le="+Inf"} 3001
+relay_forward_seconds_sum{node="relay-a"} 51.51757090700004
+relay_forward_seconds_count{node="relay-a"} 3001
 # HELP relay_messages_deduped_total Redeliveries dropped by id
 # TYPE relay_messages_deduped_total counter
-relay_messages_deduped_total{node="relay-a"} 81
+relay_messages_deduped_total{node="relay-a"} 21
 # HELP relay_messages_forwarded_total Messages acknowledged by the peer over QUIC
 # TYPE relay_messages_forwarded_total counter
-relay_messages_forwarded_total{node="relay-a"} 4001
+relay_messages_forwarded_total{node="relay-a"} 3001
 # HELP relay_messages_published_total Messages published to Kafka or RabbitMQ
 # TYPE relay_messages_published_total counter
-relay_messages_published_total{node="relay-a"} 4001
+relay_messages_published_total{node="relay-a"} 3001
 # HELP relay_messages_received_total Unique messages accepted
 # TYPE relay_messages_received_total counter
-relay_messages_received_total{node="relay-a"} 4001
+relay_messages_received_total{node="relay-a"} 3001
 # HELP relay_publish_errors_total Failed sink publishes
 # TYPE relay_publish_errors_total counter
 relay_publish_errors_total{node="relay-a"} 0

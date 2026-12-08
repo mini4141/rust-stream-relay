@@ -6,14 +6,14 @@ relay A forwarded  1000 (QUIC, each acked by relay B)
 relay A deduped    20 (client resends of the first 20 ids)
 relay B received   1000 (over QUIC, each id once)
 relay B deduped    100 (simulated QUIC redelivery, dropped by id)
-kafka unique       1000  messages 1000
-rabbitmq unique    1000  messages 1000
+kafka unique       1000 (of 3000 in the topic since the consumer started)
+rabbitmq unique    1000 (of 3000 in the queue since the consumer started)
 RESULT: counts match
 
 # Prometheus on relay B
 # HELP relay_messages_deduped_total Redeliveries dropped by id
 # TYPE relay_messages_deduped_total counter
-relay_messages_deduped_total{node="relay-b"} 400
+relay_messages_deduped_total{node="relay-b"} 300
 # HELP relay_messages_received_total Unique messages accepted
 # TYPE relay_messages_received_total counter
-relay_messages_received_total{node="relay-b"} 4001
+relay_messages_received_total{node="relay-b"} 3001

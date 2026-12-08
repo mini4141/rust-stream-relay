@@ -1,33 +1,24 @@
 
 Running 1 test using 1 worker
 
-  x  1 counters.spec.ts:3:5 › send 1,000 messages into relay A and see matching counters (1.0m)
+  x  1 counters.spec.ts:3:5 › send 1,000 messages into relay A and see matching counters (1.2s)
 
 
   1) counters.spec.ts:3:5 › send 1,000 messages into relay A and see matching counters ─────────────
 
-    Error: [31mTimed out 60000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoHaveText[2m([22m[32mexpected[39m[2m)[22m
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
 
-    Locator: getByTestId('match')
-    Expected string: [32m"counts [7mmatch[27m"[39m
-    Received string: [31m"counts [7mdiffer or idle[27m"[39m
-    Call log:
-    [2m  - expect.toHaveText with timeout 60000ms[22m
-    [2m  - waiting for getByTestId('match')[22m
-    [2m    63 × locator resolved to <span class="badge" data-testid="match">counts differ or idle</span>[22m
-    [2m       - unexpected value "counts differ or idle"[22m
+    Expected: [32m1000[39m
+    Received: [31m0[39m
 
-
-       6 |   const before = Number((await page.getByTestId("a received").innerText()).replace(/,/g, ""));
-       7 |   await page.getByRole("button", { name: /Send 1,000/ }).click();
-    >  8 |   await expect(page.getByTestId("match")).toHaveText("counts match", { timeout: 60_000 });
-         |                                           ^
+       8 |   await expect(page.getByTestId("match")).toHaveText("counts match", { timeout: 60_000 });
        9 |   const after = Number((await page.getByTestId("a received").innerText()).replace(/,/g, ""));
-      10 |   expect(after - before).toBe(1000);
+    > 10 |   expect(after - before).toBe(1000);
+         |                          ^
       11 |   await expect(page.getByTestId("kafka")).toHaveText((after).toLocaleString("en-US"));
-        at C:\Users\ThinkPad\Pictures\mmvie-v3\weeks\week-2\repos\5-rust-stream-relay\tests\e2e\counters.spec.ts:8:43
+      12 |   await expect(page.getByTestId("rabbitmq")).toHaveText((after).toLocaleString("en-US"));
+      13 |   if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT, fullPage: true });
+        at C:\Users\ThinkPad\Pictures\mmvie-v3\weeks\week-2\repos\5-rust-stream-relay\tests\e2e\counters.spec.ts:10:26
 
-  Slow test file: counters.spec.ts (1.0m)
-  Consider splitting slow test files to speed up parallel execution
   1 failed
     counters.spec.ts:3:5 › send 1,000 messages into relay A and see matching counters ──────────────

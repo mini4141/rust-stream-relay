@@ -1,0 +1,27 @@
+   Compiling relay v0.1.0 (/src/relay)
+   Compiling consumer v0.1.0 (/src/consumer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.32s
+     Running unittests src/main.rs (/target/debug/build/consumer/2f8890bf770f41e5/out/consumer-2f8890bf770f41e5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/target/debug/build/relay/338ac3e63c7f3043/out/relay-338ac3e63c7f3043)
+
+running 6 tests
+test dedupe::tests::repeat_is_dropped_and_forget_allows_retry ... ok
+test dedupe::tests::oldest_id_is_evicted_at_capacity ... ok
+test framing::tests::oversized_frame_is_rejected ... ok
+test framing::tests::frame_round_trip ... ok
+test store::tests::counters_are_written_to_the_stats_table ... ok
+test socks5::tests::connect_through_the_proxy ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running unittests src/main.rs (/target/debug/build/relay/b7ecb05b307d5500/out/relay-b7ecb05b307d5500)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

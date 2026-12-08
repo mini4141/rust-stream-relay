@@ -120,6 +120,11 @@ struct SendResult {
 
 /// Demo sender: N messages through this node's own gRPC `Send`, 32 at a time.
 async fn send(State(s): State<AppState>, Query(p): Query<SendParams>) -> Json<SendResult> {
+    // Run to completion even if the caller disconnects, so a dropped request never leaves messages half-processed.
+    Json(tokio::spawn(run_send(s, p)).await.expect("send task"))
+}
+
+async fn run_send(s: AppState, p: SendParams) -> SendResult {
     let n = p.n.unwrap_or(1000).min(100_000);
     let dup = p.dup.unwrap_or(0).min(n);
     let run = format!("run-{}", &uuid::Uuid::new_v4().to_string()[..8]);
@@ -157,7 +162,7 @@ async fn send(State(s): State<AppState>, Query(p): Query<SendParams>) -> Json<Se
     let duplicate_acks = results.iter().filter(|r| **r == Some(true)).count() as u64;
     let failed = results.len() as u64 - acked;
     tracing::info!(%run, sent = n, acked, duplicate_acks, failed, elapsed_ms = elapsed.as_millis() as u64, "demo send finished");
-    Json(SendResult {
+    SendResult {
         run,
         sent: n + dup,
         acked,
@@ -165,5 +170,5 @@ async fn send(State(s): State<AppState>, Query(p): Query<SendParams>) -> Json<Se
         failed,
         elapsed_ms: elapsed.as_millis(),
         msgs_per_sec: (acked as f64 / elapsed.as_secs_f64().max(0.001)) as u64,
-    })
+    }
 }
