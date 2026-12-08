@@ -1,0 +1,19 @@
+== send 1000 into relay A (gRPC Send, 32 in flight)
+{"run":"run-09c8f279","sent":1020,"acked":1020,"duplicate_acks":20,"failed":0,"elapsed_ms":605,"msgs_per_sec":1684}
+== counts
+relay A received   1000
+relay A forwarded  1000 (QUIC, each acked by relay B)
+relay A deduped    20 (client resends of the first 20 ids)
+relay B received   1000 (over QUIC, each id once)
+relay B deduped    100 (simulated QUIC redelivery, dropped by id)
+kafka unique       1000  messages 1000
+rabbitmq unique    1000  messages 1000
+RESULT: counts match
+
+# Kafka topic relay.events (Redpanda): partitions and high watermarks (rpk)
+PARTITION  LEADER  EPOCH  REPLICAS  LOG-START-OFFSET  HIGH-WATERMARK
+0          0       1      [0]       0                 4000
+
+# RabbitMQ queues (rabbitmqctl)
+name	messages_ready	messages_unacknowledged	consumers
+relay.events	0	0	1

@@ -1,0 +1,20 @@
+# relay-b log: QUIC listener and the peer connection from relay A (JSON logs)
+{"timestamp":"2026-12-08T14:19:03.705350Z","level":"INFO","fields":{"message":"starting","node":"relay-b","cfg":"Config { node: \"relay-b\", grpc_addr: \"0.0.0.0:50051\", http_addr: \"0.0.0.0:8080\", socks5_addr: None, quic_listen: Some(\"0.0.0.0:4433\"), peer_quic: None, peer_grpc: None, kafka_brokers: None, kafka_topic: \"relay.events\", kafka_sasl_password: None, rabbit_url: Some(\"amqp://rsr:rsr-local-pass@rabbitmq:5672\"), rabbit_queue: \"relay.events\", data_dir: \"/data\", static_dir: Some(\"/srv/web\"), consumer_url: None, forward_dup_every: 10 }"},"target":"relay"}
+{"timestamp":"2026-12-08T14:19:17.772864Z","level":"INFO","fields":{"message":"quic listening","addr":"Some(0.0.0.0:4433)"},"target":"relay::quic"}
+{"timestamp":"2026-12-08T14:19:21.386768Z","level":"INFO","fields":{"message":"quic peer connected","remote":"172.21.0.6:55157"},"target":"relay::quic"}
+{"timestamp":"2026-12-08T14:20:34.902529Z","level":"INFO","fields":{"message":"quic peer connected","remote":"172.21.0.6:55157"},"target":"relay::quic"}
+
+# relay-a: forward round trip histogram (Prometheus), messages forwarded over QUIC
+relay_forward_seconds_sum{node="relay-a"} 45.19868124600009
+relay_forward_seconds_count{node="relay-a"} 4001
+# HELP relay_messages_forwarded_total Messages acknowledged by the peer over QUIC
+# TYPE relay_messages_forwarded_total counter
+relay_messages_forwarded_total{node="relay-a"} 4001
+
+# relay-b: messages received over QUIC, redeliveries dropped
+# HELP relay_messages_deduped_total Redeliveries dropped by id
+# TYPE relay_messages_deduped_total counter
+relay_messages_deduped_total{node="relay-b"} 400
+# HELP relay_messages_received_total Unique messages accepted
+# TYPE relay_messages_received_total counter
+relay_messages_received_total{node="relay-b"} 4001

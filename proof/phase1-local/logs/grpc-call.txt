@@ -1,0 +1,23 @@
+# grpcurl -d '{"id":"proof-grpc-1","payload":"aGVsbG8="}' relay-a:50051 relay.v1.Relay/Send
+{
+  "id": "proof-grpc-1"
+}
+# same id again: the ack says duplicate
+{
+  "id": "proof-grpc-1",
+  "duplicate": true
+}
+# Relay.Stats on relay A and relay B
+{
+  "node": "relay-a",
+  "received": "4001",
+  "forwarded": "4001",
+  "deduped": "81",
+  "published": "4001"
+}
+{
+  "node": "relay-b",
+  "received": "4001",
+  "deduped": "400",
+  "published": "4001"
+}

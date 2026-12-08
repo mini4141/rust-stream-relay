@@ -1,0 +1,14 @@
+target/
+node_modules/
+dist/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.local/
+.env
+data/
+*.pem
+*.key
+results/
+test-results/

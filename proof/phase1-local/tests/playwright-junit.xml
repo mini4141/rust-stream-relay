@@ -1,0 +1,31 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="65.062921">
+<testsuite name="counters.spec.ts" timestamp="2026-12-08T14:21:07.428Z" hostname="" tests="1" failures="1" skipped="0" time="61.015" errors="0">
+<testcase name="send 1,000 messages into relay A and see matching counters" classname="counters.spec.ts" time="61.015">
+<failure message="counters.spec.ts:3:5 send 1,000 messages into relay A and see matching counters" type="FAILURE">
+<![CDATA[  counters.spec.ts:3:5 › send 1,000 messages into relay A and see matching counters ────────────────
+
+    Error: Timed out 60000ms waiting for expect(locator).toHaveText(expected)
+
+    Locator: getByTestId('match')
+    Expected string: "counts match"
+    Received string: "counts differ or idle"
+    Call log:
+      - expect.toHaveText with timeout 60000ms
+      - waiting for getByTestId('match')
+        63 × locator resolved to <span class="badge" data-testid="match">counts differ or idle</span>
+           - unexpected value "counts differ or idle"
+
+
+       6 |   const before = Number((await page.getByTestId("a received").innerText()).replace(/,/g, ""));
+       7 |   await page.getByRole("button", { name: /Send 1,000/ }).click();
+    >  8 |   await expect(page.getByTestId("match")).toHaveText("counts match", { timeout: 60_000 });
+         |                                           ^
+       9 |   const after = Number((await page.getByTestId("a received").innerText()).replace(/,/g, ""));
+      10 |   expect(after - before).toBe(1000);
+      11 |   await expect(page.getByTestId("kafka")).toHaveText((after).toLocaleString("en-US"));
+        at C:\Users\ThinkPad\Pictures\mmvie-v3\weeks\week-2\repos\5-rust-stream-relay\tests\e2e\counters.spec.ts:8:43
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

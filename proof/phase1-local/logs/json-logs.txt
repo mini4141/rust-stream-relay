@@ -1,0 +1,11 @@
+# relay-a stdout (JSON, tracing)
+{"timestamp":"2026-12-08T14:19:04.198272Z","level":"INFO","fields":{"message":"starting","node":"relay-a","cfg":"Config { node: \"relay-a\", grpc_addr: \"0.0.0.0:50051\", http_addr: \"0.0.0.0:8080\", socks5_addr: Some(\"0.0.0.0:1080\"), quic_listen: None, peer_quic: Some(\"relay-b:4433\"), peer_grpc: Some(\"http://relay-b:50051\"), kafka_brokers: Some(\"redpanda:9092\"), kafka_topic: \"relay.events\", kafka_sasl_password: None, rabbit_url: None, rabbit_queue: \"relay.events\", data_dir: \"/data\", static_dir: Some(\"/srv/web\"), consumer_url: Some(\"http://consumer:8090\"), forward_dup_every: 10 }"},"target":"relay"}
+{"timestamp":"2026-12-08T14:19:04.205003Z","level":"INFO","fields":{"message":"kafka sink ready","brokers":"redpanda:9092","topic":"relay.events"},"target":"relay::sinks"}
+{"timestamp":"2026-12-08T14:19:04.223268Z","level":"INFO","fields":{"message":"http listening","addr":"0.0.0.0:8080"},"target":"relay"}
+{"timestamp":"2026-12-08T14:19:04.223305Z","level":"INFO","fields":{"message":"grpc listening","addr":"0.0.0.0:50051"},"target":"relay"}
+{"timestamp":"2026-12-08T14:19:04.223758Z","level":"INFO","fields":{"message":"socks5 listening","addr":"0.0.0.0:1080"},"target":"relay::socks5"}
+{"timestamp":"2026-12-08T14:19:21.895914Z","level":"INFO","fields":{"message":"demo send finished","run":"run-751a83be","sent":1000,"acked":1020,"duplicate_acks":20,"failed":0,"elapsed_ms":753},"target":"relay::http"}
+{"timestamp":"2026-12-08T14:19:47.933574Z","level":"INFO","fields":{"message":"demo send finished","run":"run-6b0c73aa","sent":1000,"acked":1020,"duplicate_acks":20,"failed":0,"elapsed_ms":540},"target":"relay::http"}
+{"timestamp":"2026-12-08T14:19:56.712435Z","level":"INFO","fields":{"message":"demo send finished","run":"run-cd1d1b90","sent":1000,"acked":1020,"duplicate_acks":20,"failed":0,"elapsed_ms":563},"target":"relay::http"}
+{"timestamp":"2026-12-08T14:20:35.494696Z","level":"INFO","fields":{"message":"demo send finished","run":"run-09c8f279","sent":1000,"acked":1020,"duplicate_acks":20,"failed":0,"elapsed_ms":605},"target":"relay::http"}
+{"timestamp":"2026-12-08T14:20:45.444890Z","level":"INFO","fields":{"message":"socks5 connect","host":"relay-b","port":8080},"target":"relay::socks5"}

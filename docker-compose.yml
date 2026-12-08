@@ -1,0 +1,53 @@
+name: rsr
+x-relay: &relay
+  build: { context: ., dockerfile: docker/Dockerfile, target: relay }
+  image: rsr-relay
+  labels: { project: rsr }
+  environment: &relay-env
+    FORWARD_DUP_EVERY: ${FORWARD_DUP_EVERY:-10}
+    RUST_LOG: info,rdkafka=warn
+    DATA_DIR: /data
+  depends_on: [redpanda, rabbitmq]
+
+services:
+  redpanda:
+    image: docker.redpanda.com/redpandadata/redpanda:v24.2.7
+    labels: { project: rsr }
+    command: >
+      redpanda start --mode dev-container --smp 1 --memory 512M --reserve-memory 0M --overprovisioned
+      --kafka-addr internal://0.0.0.0:9092 --advertise-kafka-addr internal://redpanda:9092
+  rabbitmq:
+    image: rabbitmq:3.13-alpine
+    labels: { project: rsr }
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBIT_USER:-rsr}
+      RABBITMQ_DEFAULT_PASS: ${RABBIT_PASS:-rsr-local-pass}
+  relay-b:
+    <<: *relay
+    environment:
+      <<: *relay-env
+      NODE: relay-b
+      QUIC_LISTEN: 0.0.0.0:4433
+      RABBIT_URL: amqp://${RABBIT_USER:-rsr}:${RABBIT_PASS:-rsr-local-pass}@rabbitmq:5672
+    ports: ["8081:8080", "50052:50051"]
+  relay-a:
+    <<: *relay
+    environment:
+      <<: *relay-env
+      NODE: relay-a
+      PEER_QUIC: relay-b:4433
+      PEER_GRPC: http://relay-b:50051
+      KAFKA_BROKERS: redpanda:9092
+      SOCKS5_ADDR: 0.0.0.0:1080
+      CONSUMER_URL: http://consumer:8090
+    ports: ["8080:8080", "50051:50051", "1080:1080"]
+    depends_on: [redpanda, rabbitmq, relay-b, consumer]
+  consumer:
+    build: { context: ., dockerfile: docker/Dockerfile, target: consumer }
+    image: rsr-consumer
+    labels: { project: rsr }
+    environment:
+      KAFKA_BROKERS: redpanda:9092
+      RABBIT_URL: amqp://${RABBIT_USER:-rsr}:${RABBIT_PASS:-rsr-local-pass}@rabbitmq:5672
+    ports: ["8090:8090"]
+    depends_on: [redpanda, rabbitmq]

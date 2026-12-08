@@ -69,6 +69,7 @@ Work strictly in order. A phase is done only when its proof exists (§8) and its
   - `scripts/test-all.sh` runs every test layer.
   - `scripts/capture-proof.sh <phase>` captures the proof for a phase.
 - Keep `README.md` current. It covers what the project is, the architecture diagram, a quickstart, deploy/destroy, a link to `proof/README.md` and `docs/PORTFOLIO.md`, and the CI badge.
+- Leave the machine as you found it: when the work ends, remove this project's containers, volumes, images, kind clusters, build output and the cache growth, as in `guide/OPERATIONS-GUIDE.md` ("Disk stays the same"). Keep source, `proof/` and `docs/`.
 - Don't put any hiring company's name anywhere in the repo. Describe the target role generically.
 - `docs/AI_USAGE.md`: briefly note how AI coding tools were used and how their output was reviewed and tested.
 

@@ -1,0 +1,18 @@
+:root { font-family: system-ui, sans-serif; color: #0f172a; background: #f8fafc; }
+body { margin: 0; }
+main { max-width: 980px; margin: 0 auto; padding: 24px; }
+header { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+h1 { margin: 0; font-size: 24px; flex: 1; }
+h2 { font-size: 16px; margin: 0 0 12px; } h2 small { color: #64748b; font-weight: 400; margin-left: 8px; }
+.badge { padding: 4px 10px; border-radius: 999px; background: #e2e8f0; font-size: 13px; }
+.badge.ok { background: #bbf7d0; color: #14532d; }
+.rate { font-variant-numeric: tabular-nums; color: #475569; }
+button { background: #b45309; color: #fff; border: 0; border-radius: 6px; padding: 8px 14px; font-size: 14px; cursor: pointer; }
+button:disabled { opacity: .6; }
+.last { color: #475569; }
+.cards { display: grid; gap: 16px; margin-top: 20px; }
+article { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; }
+.row { display: flex; gap: 12px; flex-wrap: wrap; }
+.counter { flex: 1; min-width: 120px; background: #f1f5f9; border-radius: 8px; padding: 12px; }
+.value { font-size: 28px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.label { color: #64748b; font-size: 13px; }

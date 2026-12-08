@@ -1,0 +1,19 @@
+# at-least-once delivery with dedupe by message id
+# relay A forwards every 10th message twice (FORWARD_DUP_EVERY=10), as a retry after a lost ack would.
+# relay B drops the repeat by id, so its received count stays equal to what was sent.
+relay A received   1000
+relay A forwarded  1000 (QUIC, each acked by relay B)
+relay A deduped    20 (client resends of the first 20 ids)
+relay B received   1000 (over QUIC, each id once)
+relay B deduped    100 (simulated QUIC redelivery, dropped by id)
+kafka unique       1000  messages 1000
+rabbitmq unique    1000  messages 1000
+RESULT: counts match
+
+# Prometheus on relay B
+# HELP relay_messages_deduped_total Redeliveries dropped by id
+# TYPE relay_messages_deduped_total counter
+relay_messages_deduped_total{node="relay-b"} 400
+# HELP relay_messages_received_total Unique messages accepted
+# TYPE relay_messages_received_total counter
+relay_messages_received_total{node="relay-b"} 4001
