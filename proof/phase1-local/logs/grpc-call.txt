@@ -10,14 +10,14 @@
 # Relay.Stats on relay A and relay B
 {
   "node": "relay-a",
-  "received": "3001",
-  "forwarded": "3001",
+  "received": "1001",
+  "forwarded": "1001",
   "deduped": "21",
-  "published": "3001"
+  "published": "1001"
 }
 {
   "node": "relay-b",
-  "received": "3001",
-  "deduped": "300",
-  "published": "3001"
+  "received": "1001",
+  "deduped": "100",
+  "published": "1001"
 }

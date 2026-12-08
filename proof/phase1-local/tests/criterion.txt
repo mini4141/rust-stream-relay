@@ -1,0 +1,45 @@
+    Finished `bench` profile [optimized] target(s) in 0.44s
+     Running ../benches/forward.rs (/target/release/build/relay/a37aad29439536f2/out/forward-a37aad29439536f2)
+Gnuplot not found, using plotters backend
+Benchmarking hot_path/frame_encode
+Benchmarking hot_path/frame_encode: Warming up for 3.0000 s
+Benchmarking hot_path/frame_encode: Collecting 100 samples in estimated 5.0002 s (88M iterations)
+Benchmarking hot_path/frame_encode: Analyzing
+hot_path/frame_encode   time:   [54.954 ns 56.372 ns 58.066 ns]
+                        thrpt:  [17.222 Melem/s 17.739 Melem/s 18.197 Melem/s]
+                 change:
+                        time:   [-3.3717% +0.2589% +4.5055%] (p = 0.90 > 0.05)
+                        thrpt:  [-4.3113% -0.2583% +3.4893%]
+                        No change in performance detected.
+Found 15 outliers among 100 measurements (15.00%)
+  9 (9.00%) high mild
+  6 (6.00%) high severe
+Benchmarking hot_path/dedupe_first_seen
+Benchmarking hot_path/dedupe_first_seen: Warming up for 3.0000 s
+Benchmarking hot_path/dedupe_first_seen: Collecting 100 samples in estimated 5.0017 s (9.6M iterations)
+Benchmarking hot_path/dedupe_first_seen: Analyzing
+hot_path/dedupe_first_seen
+                        time:   [565.11 ns 617.15 ns 681.27 ns]
+                        thrpt:  [1.4679 Melem/s 1.6203 Melem/s 1.7696 Melem/s]
+                 change:
+                        time:   [-22.603% -13.334% -2.5337%] (p = 0.00 < 0.05)
+                        thrpt:  [+2.5996% +15.386% +29.204%]
+                        Performance has improved.
+Found 10 outliers among 100 measurements (10.00%)
+  3 (3.00%) high mild
+  7 (7.00%) high severe
+
+Benchmarking forward_path/quic_forward_roundtrip
+Benchmarking forward_path/quic_forward_roundtrip: Warming up for 3.0000 s
+Benchmarking forward_path/quic_forward_roundtrip: Collecting 30 samples in estimated 5.0988 s (18k iterations)
+Benchmarking forward_path/quic_forward_roundtrip: Analyzing
+forward_path/quic_forward_roundtrip
+                        time:   [239.03 µs 249.95 µs 265.36 µs]
+                        thrpt:  [3.7685 Kelem/s 4.0008 Kelem/s 4.1836 Kelem/s]
+                 change:
+                        time:   [-6.7410% -1.1919% +5.8447%] (p = 0.71 > 0.05)
+                        thrpt:  [-5.5220% +1.2063% +7.2283%]
+                        No change in performance detected.
+Found 3 outliers among 30 measurements (10.00%)
+  3 (10.00%) high mild
+

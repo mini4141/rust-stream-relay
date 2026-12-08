@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 counters.spec.ts:3:5 › send 1,000 messages into relay A and see matching counters (3.0s)
+
+  1 passed (5.8s)

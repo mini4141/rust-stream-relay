@@ -1,20 +1,8 @@
-    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.45s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.40s
      Running tests/headline.rs (/target/debug/build/relay/9f868c22a1db7c8e/out/headline-9f868c22a1db7c8e)
 
 running 1 test
+test thousand_messages_into_a_arrive_in_b_kafka_and_rabbitmq ... ok
 
-thread 'thousand_messages_into_a_arrive_in_b_kafka_and_rabbitmq' (25) panicked at relay/tests/headline.rs:77:5:
-assertion `left == right` failed: relay A received
-  left: 1968
- right: 1000
-note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
-test thousand_messages_into_a_arrive_in_b_kafka_and_rabbitmq ... FAILED
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.64s
 
-failures:
-
-failures:
-    thousand_messages_into_a_arrive_in_b_kafka_and_rabbitmq
-
-test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 34.50s
-
-error: test failed, to rerun pass `-p relay --test headline`

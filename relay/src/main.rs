@@ -13,7 +13,17 @@ use std::sync::Arc;
 async fn main() -> Result<()> {
     telemetry::init_tracing();
     let cfg = Arc::new(Config::from_env());
-    tracing::info!(node = %cfg.node, ?cfg, "starting");
+    // Never log the whole config: it holds broker and queue credentials.
+    tracing::info!(
+        node = %cfg.node,
+        grpc = %cfg.grpc_addr,
+        http = %cfg.http_addr,
+        quic_listen = ?cfg.quic_listen,
+        peer_quic = ?cfg.peer_quic,
+        kafka = cfg.kafka_brokers.is_some(),
+        rabbitmq = cfg.rabbit_url.is_some(),
+        "starting"
+    );
 
     let sinks = Sinks::from_config(&cfg).await?;
     let forwarder = match &cfg.peer_quic {

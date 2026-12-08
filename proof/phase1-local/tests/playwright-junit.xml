@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="5.845349000000001">
+<testsuite name="counters.spec.ts" timestamp="2026-12-08T14:57:02.155Z" hostname="" tests="1" failures="0" skipped="0" time="2.999" errors="0">
+<testcase name="send 1,000 messages into relay A and see matching counters" classname="counters.spec.ts" time="2.999">
+</testcase>
+</testsuite>
+</testsuites>

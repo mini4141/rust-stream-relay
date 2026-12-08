@@ -1,11 +1,11 @@
 == send 1000 into relay A (gRPC Send, 32 in flight)
-{"run":"run-5b7e68d4","sent":1020,"acked":1020,"duplicate_acks":20,"failed":0,"elapsed_ms":836,"msgs_per_sec":1218}
+{"run":"run-19a56e0b","sent":1020,"acked":1020,"duplicate_acks":20,"failed":0,"elapsed_ms":1015,"msgs_per_sec":1004}
 == counts
 relay A received   1000
 relay A forwarded  1000 (QUIC, each acked by relay B)
 relay A deduped    20 (client resends of the first 20 ids)
 relay B received   1000 (over QUIC, each id once)
 relay B deduped    100 (simulated QUIC redelivery, dropped by id)
-kafka unique       1000 (of 3000 in the topic since the consumer started)
-rabbitmq unique    1000 (of 3000 in the queue since the consumer started)
+kafka unique       1000 (of 1000 in the topic since the consumer started)
+rabbitmq unique    1000 (of 1000 in the queue since the consumer started)
 RESULT: counts match

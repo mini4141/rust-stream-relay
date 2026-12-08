@@ -1,7 +1,7 @@
 use std::env;
 
 /// Runtime configuration, read from environment variables (see `.env.example`).
-#[derive(Clone, Debug)]
+#[derive(Clone)]
 pub struct Config {
     pub node: String,
     pub grpc_addr: String,

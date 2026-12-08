@@ -2,13 +2,12 @@
 HTTP/1.1 200 OK
 content-type: text/plain; charset=utf-8
 content-length: 2
-date: Tue, 08 Dec 2026 14:51:14 GMT
+date: Tue, 08 Dec 2026 14:56:44 GMT
 
 ok
 # relay-a log
-{"timestamp":"2026-12-08T14:50:10.128009Z","level":"INFO","fields":{"message":"starting","node":"relay-a","cfg":"Config { node: \"relay-a\", grpc_addr: \"0.0.0.0:50051\", http_addr: \"0.0.0.0:8080\", socks5_addr: Some(\"0.0.0.0:1080\"), quic_listen: None, peer_quic: Some(\"relay-b:4433\"), peer_grpc: Some(\"http://relay-b:50051\"), kafka_brokers: Some(\"redpanda:9092\"), kafka_topic: \"relay.events\", kafka_sasl_password: None, rabbit_url: None, rabbit_queue: \"relay.events\", data_dir: \"/data\", static_dir: Some(\"/srv/web\"), consumer_url: Some(\"http://consumer:8090\"), forward_dup_every: 10 }"},"target":"relay"}
-{"timestamp":"2026-12-08T14:50:10.153462Z","level":"INFO","fields":{"message":"socks5 listening","addr":"0.0.0.0:1080"},"target":"relay::socks5"}
-{"timestamp":"2026-12-08T14:51:14.853073Z","level":"INFO","fields":{"message":"socks5 connect","host":"relay-b","port":8080},"target":"relay::socks5"}
+{"timestamp":"2026-12-08T14:56:16.335950Z","level":"INFO","fields":{"message":"socks5 listening","addr":"0.0.0.0:1080"},"target":"relay::socks5"}
+{"timestamp":"2026-12-08T14:56:44.287730Z","level":"INFO","fields":{"message":"socks5 connect","host":"relay-b","port":8080},"target":"relay::socks5"}
 # metric
 # HELP relay_socks5_connections_total SOCKS5 CONNECT requests served
 # TYPE relay_socks5_connections_total counter
