@@ -4,7 +4,8 @@ test("send 1,000 messages into relay A and see matching counters", async ({ page
   await page.goto("/");
   await expect(page.getByRole("heading", { name: "Rust Stream Relay" })).toBeVisible();
   const num = async (id: string) => Number((await page.getByTestId(id).innerText()).replace(/,/g, ""));
-  await page.waitForTimeout(1500); // let the first SSE snapshots arrive
+  await page.waitForSelector("main[data-loaded=\"1\"]"); // first SSE snapshot has arrived
+  await page.waitForTimeout(1000);
   await expect(page.getByTestId("match")).toHaveText("idle");
   const [before, k0, r0] = [await num("a received"), await num("kafka"), await num("rabbitmq")];
   await page.getByRole("button", { name: /Send 1,000/ }).click();

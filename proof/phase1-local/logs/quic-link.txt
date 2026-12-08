@@ -1,12 +1,11 @@
 # relay-b log: QUIC listener and the peer connection from relay A (JSON logs)
-{"timestamp":"2026-12-08T14:42:19.049565Z","level":"INFO","fields":{"message":"starting","node":"relay-b","cfg":"Config { node: \"relay-b\", grpc_addr: \"0.0.0.0:50051\", http_addr: \"0.0.0.0:8080\", socks5_addr: None, quic_listen: Some(\"0.0.0.0:4433\"), peer_quic: None, peer_grpc: None, kafka_brokers: None, kafka_topic: \"relay.events\", kafka_sasl_password: None, rabbit_url: Some(\"amqp://rsr:rsr-local-pass@rabbitmq:5672\"), rabbit_queue: \"relay.events\", data_dir: \"/data\", static_dir: Some(\"/srv/web\"), consumer_url: None, forward_dup_every: 10 }"},"target":"relay"}
-{"timestamp":"2026-12-08T14:42:19.079467Z","level":"INFO","fields":{"message":"quic listening","addr":"Some(0.0.0.0:4433)"},"target":"relay::quic"}
-{"timestamp":"2026-12-08T14:42:27.353990Z","level":"INFO","fields":{"message":"quic peer connected","remote":"172.21.0.6:50069"},"target":"relay::quic"}
-{"timestamp":"2026-12-08T14:44:49.738670Z","level":"INFO","fields":{"message":"quic peer connected","remote":"172.21.0.6:50069"},"target":"relay::quic"}
-{"timestamp":"2026-12-08T14:45:54.845081Z","level":"INFO","fields":{"message":"quic peer connected","remote":"172.21.0.6:50069"},"target":"relay::quic"}
+{"timestamp":"2026-12-08T14:50:09.724595Z","level":"INFO","fields":{"message":"starting","node":"relay-b","cfg":"Config { node: \"relay-b\", grpc_addr: \"0.0.0.0:50051\", http_addr: \"0.0.0.0:8080\", socks5_addr: None, quic_listen: Some(\"0.0.0.0:4433\"), peer_quic: None, peer_grpc: None, kafka_brokers: None, kafka_topic: \"relay.events\", kafka_sasl_password: None, rabbit_url: Some(\"amqp://rsr:rsr-local-pass@rabbitmq:5672\"), rabbit_queue: \"relay.events\", data_dir: \"/data\", static_dir: Some(\"/srv/web\"), consumer_url: None, forward_dup_every: 10 }"},"target":"relay"}
+{"timestamp":"2026-12-08T14:50:23.877177Z","level":"INFO","fields":{"message":"quic listening","addr":"Some(0.0.0.0:4433)"},"target":"relay::quic"}
+{"timestamp":"2026-12-08T14:50:30.653002Z","level":"INFO","fields":{"message":"quic peer connected","remote":"172.21.0.6:34132"},"target":"relay::quic"}
+{"timestamp":"2026-12-08T14:51:06.025116Z","level":"INFO","fields":{"message":"quic peer connected","remote":"172.21.0.6:34132"},"target":"relay::quic"}
 
 # relay-a: forward round trip histogram (Prometheus), messages forwarded over QUIC
-relay_forward_seconds_sum{node="relay-a"} 47.118716607999886
+relay_forward_seconds_sum{node="relay-a"} 546.9642372360021
 relay_forward_seconds_count{node="relay-a"} 3001
 # HELP relay_messages_forwarded_total Messages acknowledged by the peer over QUIC
 # TYPE relay_messages_forwarded_total counter

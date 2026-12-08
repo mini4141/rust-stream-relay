@@ -65,7 +65,7 @@ export function App() {
   const match = dA > 0 && dA === dFwd && dA === dB && dA === dK && dA === dR;
 
   return (
-    <main>
+    <main data-loaded={snap ? "1" : "0"}>
       <header>
         <h1>Rust Stream Relay</h1>
         <span className={match ? "badge ok" : "badge"} data-testid="match">{match ? "counts match" : dA > 0 ? "settling" : "idle"}</span>

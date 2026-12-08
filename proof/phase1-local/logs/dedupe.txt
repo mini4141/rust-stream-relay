@@ -6,8 +6,8 @@ relay A forwarded  1000 (QUIC, each acked by relay B)
 relay A deduped    20 (client resends of the first 20 ids)
 relay B received   1000 (over QUIC, each id once)
 relay B deduped    100 (simulated QUIC redelivery, dropped by id)
-kafka unique       1000 (of 4000 in the topic since the consumer started)
-rabbitmq unique    1000 (of 4000 in the queue since the consumer started)
+kafka unique       1000 (of 3000 in the topic since the consumer started)
+rabbitmq unique    1000 (of 3000 in the queue since the consumer started)
 RESULT: counts match
 
 # Prometheus on relay B
